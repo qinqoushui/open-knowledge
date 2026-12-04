@@ -601,6 +601,101 @@ Homepage: https://github.com/agentclientprotocol/typescript-sdk#readme
 
 Copyright 2025 Zed Industries, Inc. and contributors
 
+### `@aws-sdk/checksums@3.1002.7`
+Homepage: https://github.com/aws/aws-sdk-js-v3/tree/main/packages-internal/checksums
+
+Copyright 2019 Amazon.com, Inc. or its affiliates. All Rights Reserved.
+
+### `@aws-sdk/client-s3@3.1184.0`
+Homepage: https://github.com/aws/aws-sdk-js-v3/tree/main/clients/client-s3
+
+Copyright 2018-2020 Amazon.com, Inc. or its affiliates. All Rights Reserved.
+
+### `@aws-sdk/core@3.981.2`
+Homepage: https://github.com/aws/aws-sdk-js-v3/tree/main/packages-internal/core
+
+Copyright 2018 Amazon.com, Inc. or its affiliates. All Rights Reserved.
+
+### `@aws-sdk/credential-provider-env@3.972.86`
+Homepage: https://github.com/aws/aws-sdk-js-v3/tree/main/packages-internal/credential-provider-env
+
+Copyright 2018-2020 Amazon.com, Inc. or its affiliates. All Rights Reserved.
+
+### `@aws-sdk/credential-provider-http@3.972.89`
+Homepage: https://github.com/aws/aws-sdk-js-v3/tree/main/packages-internal/credential-provider-http
+
+_(LICENSE template present but no copyright line filled in; refer to the package source for canonical attribution.)_
+
+### `@aws-sdk/credential-provider-ini@3.973.33`
+Homepage: https://github.com/aws/aws-sdk-js-v3/tree/main/packages-internal/credential-provider-ini
+
+Copyright 2018-2020 Amazon.com, Inc. or its affiliates. All Rights Reserved.
+
+### `@aws-sdk/credential-provider-login@3.972.94`
+Homepage: https://github.com/aws/aws-sdk-js-v3/tree/main/packages-internal/credential-provider-login
+
+_(LICENSE template present but no copyright line filled in; refer to the package source for canonical attribution.)_
+
+### `@aws-sdk/credential-provider-node@3.972.100`
+Homepage: https://github.com/aws/aws-sdk-js-v3/tree/main/packages-internal/credential-provider-node
+
+Copyright 2018-2020 Amazon.com, Inc. or its affiliates. All Rights Reserved.
+
+### `@aws-sdk/credential-provider-process@3.972.86`
+Homepage: https://github.com/aws/aws-sdk-js-v3/tree/main/packages-internal/credential-provider-process
+
+Copyright 2019 Amazon.com, Inc. or its affiliates. All Rights Reserved.
+
+### `@aws-sdk/credential-provider-sso@3.973.30`
+Homepage: https://github.com/aws/aws-sdk-js-v3/tree/main/packages-internal/credential-provider-sso
+
+Copyright 2019 Amazon.com, Inc. or its affiliates. All Rights Reserved.
+
+### `@aws-sdk/credential-provider-web-identity@3.972.92`
+Homepage: https://github.com/aws/aws-sdk-js-v3/tree/main/packages-internal/credential-provider-web-identity
+
+Copyright 2019 Amazon.com, Inc. or its affiliates. All Rights Reserved.
+
+### `@aws-sdk/middleware-sdk-s3@3.972.92`
+Homepage: https://github.com/aws/aws-sdk-js-v3/tree/main/packages-internal/middleware-sdk-s3
+
+Copyright 2019 Amazon.com, Inc. or its affiliates. All Rights Reserved.
+
+### `@aws-sdk/nested-clients@3.998.5`
+Homepage: https://github.com/aws/aws-sdk-js-v3/tree/main/packages/nested-clients
+
+_(LICENSE template present but no copyright line filled in; refer to the package source for canonical attribution.)_
+
+### `@aws-sdk/s3-request-presigner@3.1184.0`
+Homepage: https://github.com/aws/aws-sdk-js-v3/tree/main/packages/s3-request-presigner
+
+Copyright 2019 Amazon.com, Inc. or its affiliates. All Rights Reserved.
+
+### `@aws-sdk/signature-v4-multi-region@3.996.52`
+Homepage: https://github.com/aws/aws-sdk-js-v3/tree/main/packages/signature-v4-multi-region
+
+Copyright 2019 Amazon.com, Inc. or its affiliates. All Rights Reserved.
+
+### `@aws-sdk/token-providers@3.1177.0`
+Homepage: https://github.com/aws/aws-sdk-js-v3/tree/main/packages/token-providers
+
+Copyright 2018-2020 Amazon.com, Inc. or its affiliates. All Rights Reserved.
+
+### `@aws-sdk/types@3.975.1`
+Homepage: https://github.com/aws/aws-sdk-js-v3/tree/main/packages-internal/types
+
+Copyright 2018-2020 Amazon.com, Inc. or its affiliates. All Rights Reserved.
+
+### `@aws-sdk/xml-builder@3.972.43`
+Homepage: https://github.com/aws/aws-sdk-js-v3/tree/main/packages-internal/xml-builder
+
+Copyright 2018-2020 Amazon.com, Inc. or its affiliates. All Rights Reserved.
+
+### `@aws/lambda-invoke-store@0.3.0`
+Homepage: https://github.com/awslabs/aws-lambda-invoke-store
+
+_(LICENSE template present but no copyright line filled in; refer to the package source for canonical attribution.)_
+
 ### `@chevrotain/cst-dts-gen@11.0.3`
 Homepage: https://github.com/Chevrotain/chevrotain
 
@@ -641,6 +736,116 @@ NOTICE:
 prosemirror-recreate-steps
 Copyright 2018 Atypon Systems, LLC.
 ```
+
+### `@file-viewer/asset-installer@3.3.7`
+Homepage: https://github.com/flyfish-dev/file-viewer
+
+Copyright 2026 Flyfish Viewer
+
+### `@file-viewer/assets-chm@3.3.7`
+Homepage: https://github.com/flyfish-dev/file-viewer
+
+Copyright 2026 Flyfish Viewer
+
+### `@file-viewer/assets-ppt@3.3.7`
+Homepage: https://github.com/flyfish-dev/file-viewer
+
+Copyright 2026 Flyfish Viewer
+
+### `@file-viewer/assets-standard@3.3.7`
+Homepage: https://github.com/flyfish-dev/file-viewer
+
+Copyright 2026 Flyfish Viewer
+
+### `@file-viewer/core@3.3.7`
+Homepage: https://github.com/flyfish-dev/file-viewer#readme
+
+Copyright 2026 Flyfish Viewer
+
+### `@file-viewer/docx@0.3.43`
+Homepage: https://github.com/flyfish-dev/file-viewer#readme
+
+Copyright (c) 2016-2023 Volodymyr Baydalka
+
+### `@file-viewer/ppt@1.0.2`
+Homepage: https://doc.file-viewer.app/guide/on-demand-renderers
+
+Copyright 2026 Flyfish Viewer
+
+NOTICE:
+
+```
+# Source and distribution notice
+
+Copyright 2026 Flyfish. The published TypeScript PPT runtime is distributed under Apache-2.0. The development source repository remains private. The public npm archive contains compiled JavaScript, declarations, this notice and the license; it does not contain TypeScript implementation files, source maps, private QA reports, documents or fonts. This grant does not apply to previous native/WASM package versions, which retain their original licenses.
+
+The following foundation originated in the user's `flyfish-dev/msdoc-viewer` repository, main commit `a42f4a28cad75db19021ef70eaa8c10548e0eb26`, retrieved for this task:
+
+- Binary reader and utility conventions used by `src/core/binary.ts`, `utils.ts`, `xml-text.ts`.
+- Pure TypeScript DEFLATE code used by `src/core/inflate.ts`, with explicit output limits and exact-size/checksum validation added in this delivery.
+- WMF/EMF-to-SVG conversion and vector font helpers used by `src/core/vector.ts` and `vector-font.ts`, with additional record, allocation and output bounds, bitmap transforms, alpha handling and SVG image-link compatibility in this delivery. The reused converter and its new extensions remain partial implementations of the metafile formats.
+- Architecture and small geometry conventions from the project's container, worker, model, preset and shape-geometry modules. The new PPT container/persist/text/drawing logic was not copied from a legacy PowerPoint engine.
+
+Exact origin paths, destination paths and local hashes are recorded in `docs/provenance.json`. The reuse is intentional and authorized by the user's instruction to base this work on msdoc-viewer; it is not presented as independently authored foundation code.
+
+Microsoft Open Specifications are the normative PPT/CFB/OfficeArt/crypto format sources. TIFF and PICT use the original Aldus TIFF 6.0 and Apple Inside Macintosh QuickDraw specifications. SVG output follows the relevant W3C SVG specification; the Base64 encoder was independently authored from RFC 4648's alphabet, bit grouping and padding rules and checked against its standard test vectors. Links and field notes appear in `docs/spec-notes.md`, `docs/officeart.md`, `docs/renderer.md`, `docs/images.md` and `docs/encryption.md`. The specifications and their reference implementations are not redistributed as part of this source bundle.
+
+Independent test documents from the Apache POI test-data collection were used as black-box inputs. No POI parser source files were fetched or used to implement this parser, and no third-party parser code was copied or translated. Their original document bytes are excluded from this delivery; provenance identifiers and validation outcomes are retained. Authorized private inputs include native binary `.ppt` and `.pot` files and a larger binary `.ppt` produced by LibreOffice from a PPTX solely for testing. This converted case is identified separately from native inputs; it does not add PPTX support to the product. Original and converted private documents, their page images and full requested-to-resolved font manifests remain outside the repository and package. `fixtures/showcase.ppt`, `fixtures/playback.ppt`, their PNG/PCM media, raster patterns and handcrafted encrypted fixtures were authored by the included independent fixture writers.
+
+## External QA tools and distribution boundary
+
+The following tools operate outside the production TypeScript implementation:
+
+- **LibreOffice** is a black-box executable for test conversion and independent reference exports. Its implementation source was not read, copied or translated into this parser or renderer.
+- **`@napi-rs/canvas`** supplies native Canvas measurements only to an explicitly selected external Node QA adapter. The adapter and native package are not bundled or required by the viewer.
+- **Noto CJK, other system fallback fonts and Fontconfig** provide the QA environment's actual font files and family resolution. These fonts can differ from the document's requested fonts and PowerPoint's environment. No font binaries are shipped with the product.
+- **Inkscape** exports SVG to PNG for limited visual inspection. Its consumer-specific rendering limitations, including the observed nested SVG clipping issue, are not browser or PowerPoint acceptance evidence.
+- **Pillow** is an independent TIFF test encoder and pixel reference. It is not runtime code or a runtime dependency.
+
+`package.json` declares no production, optional, peer or bundled dependencies. TypeScript, Playwright and the consumer build tools are development dependencies only. The public package allowlist contains compiled modules, declarations, README and license notices. It excludes development tools, source maps, TypeScript implementation files, QA adapters, native libraries, font binaries, private inputs, reference images and internal documentation. The private repository retains the engineering provenance and regression records.
+
+This project's production runtime does not include or depend on the existing pptjs native/WASM engine, third-party PowerPoint parsers, proprietary Office binaries, external QA tools or font binaries. The cleanroom engineering claim is limited to independently implementing PPT-specific logic from documented format information, with the above reused foundation and black-box validation disclosed. It is not a legal certification or a separately audited two-team cleanroom process. Source provenance, successful parsing and agreement with an external QA renderer do not establish complete specification coverage or PowerPoint pixel equivalence; the implementation and evidence boundaries are tracked in `docs/spec-coverage.json` and `docs/spec-coverage.md`.
+```
+
+### `@file-viewer/pptx@3.3.7`
+Homepage: https://doc.file-viewer.app/
+
+Copyright 2026 Flyfish Viewer
+
+### `@file-viewer/react@3.3.7`
+Homepage: https://github.com/flyfish-dev/file-viewer#readme
+
+Copyright 2026 Flyfish Viewer
+
+### `@file-viewer/renderer-chm@3.3.7`
+Homepage: https://doc.file-viewer.app/guide/on-demand-renderers
+
+Copyright 2026 Flyfish Viewer
+
+### `@file-viewer/renderer-ppt@3.3.7`
+Homepage: https://doc.file-viewer.app/guide/on-demand-renderers
+
+Copyright 2026 Flyfish Viewer
+
+### `@file-viewer/renderer-pptx@3.3.7`
+Homepage: https://doc.file-viewer.app/guide/on-demand-renderers
+
+Copyright 2026 Flyfish Viewer
+
+### `@file-viewer/renderer-presentation@3.3.7`
+Homepage: https://doc.file-viewer.app/guide/on-demand-renderers
+
+Copyright 2026 Flyfish Viewer
+
+### `@file-viewer/renderer-spreadsheet@3.3.7`
+Homepage: https://doc.file-viewer.app/guide/on-demand-renderers
+
+Copyright 2026 Flyfish Viewer
+
+### `@file-viewer/renderer-word@3.3.7`
+Homepage: https://doc.file-viewer.app/guide/on-demand-renderers
+
+Copyright 2026 Flyfish Viewer
 
 ### `@mongodb-js/zstd@7.0.0`
 Homepage: https://github.com/mongodb-js/zstd
@@ -861,6 +1066,36 @@ CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 ````
 
+### `@smithy/core@3.41.1`
+Homepage: https://github.com/smithy-lang/smithy-typescript/tree/main/packages/core
+
+Copyright 2019 Amazon.com, Inc. or its affiliates. All Rights Reserved.
+
+### `@smithy/credential-provider-imds@4.5.2`
+Homepage: https://github.com/smithy-lang/smithy-typescript/tree/main/packages/credential-provider-imds
+
+Copyright 2018-2020 Amazon.com, Inc. or its affiliates. All Rights Reserved.
+
+### `@smithy/fetch-http-handler@5.8.1`
+Homepage: https://github.com/smithy-lang/smithy-typescript/tree/main/packages/fetch-http-handler
+
+Copyright 2018-2020 Amazon.com, Inc. or its affiliates. All Rights Reserved.
+
+### `@smithy/node-http-handler@4.14.2`
+Homepage: https://github.com/smithy-lang/smithy-typescript/tree/main/packages/node-http-handler
+
+Copyright 2018-2020 Amazon.com, Inc. or its affiliates. All Rights Reserved.
+
+### `@smithy/signature-v4@5.7.5`
+Homepage: https://github.com/smithy-lang/smithy-typescript/tree/main/packages/signature-v4
+
+Copyright 2018-2020 Amazon.com, Inc. or its affiliates. All Rights Reserved.
+
+### `@smithy/types@4.20.0`
+Homepage: https://github.com/smithy-lang/smithy-typescript/tree/main/packages/types
+
+Copyright 2019 Amazon.com, Inc. or its affiliates. All Rights Reserved.
+
 ### `baseline-browser-mapping@2.10.43`
 Homepage: https://github.com/web-platform-dx/baseline-browser-mapping
 
@@ -999,6 +1234,11 @@ _(LICENSE template present but no copyright line filled in; refer to the package
 Homepage: https://streamdown.ai
 
 Copyright 2023 Vercel, Inc.
+
+### `styled-exceljs@0.21.6`
+Homepage: https://github.com/flyfish-dev/styled-exceljs#readme
+
+Copyright (C) 2012-present   SheetJS LLC
 
 ### `tunnel-agent@0.6.0`
 Homepage: https://github.com/mikeal/tunnel-agent
@@ -5832,6 +6072,11 @@ Homepage: https://github.com/excalidraw/random-username
 
 Copyright (c) 2021 dwelle
 
+### `@file-viewer/doc@3.3.7`
+Homepage: https://github.com/flyfish-dev/docjs
+
+Copyright (c) 2026 msdoc-viewer contributors
+
 ### `@floating-ui/core@1.8.0`
 Homepage: https://floating-ui.com
 
@@ -7146,6 +7391,11 @@ Homepage: https://github.com/vimeo/player.js
 
 Copyright (c) 2016 [Vimeo](https://vimeo.com)
 
+### `@xmldom/xmldom@0.9.12`
+Homepage: https://github.com/xmldom/xmldom
+
+Copyright 2019 - present Christopher J. Brody and other contributors, as listed in: https://github.com/xmldom/xmldom/graphs/contributors Copyright 2012 - 2017 @jindw <jindw@xidea.org> and other contributors, as listed in: https://github.com/jindw/xmldom/graphs/contributors
+
 ### `@xterm/addon-fit@0.11.0`
 Homepage: https://github.com/xtermjs/xterm.js/tree/master/addons/addon-fit
 
@@ -7300,6 +7550,11 @@ Copyright (c) 2013-2019 bl contributors ----------------------------------
 Homepage: https://github.com/expressjs/body-parser
 
 Copyright (c) 2014 Jonathan Ong <me@jongleberry.com> Copyright (c) 2014-2015 Douglas Christopher Wilson <doug@somethingdoug.com>
+
+### `bowser@2.15.1`
+Homepage: https://github.com/bowser-js/bowser
+
+Copyright 2015, Dustin Diaz (the "Original Author")
 
 ### `brace-expansion@5.0.7`
 Homepage: https://github.com/juliangruber/brace-expansion
@@ -7566,6 +7821,11 @@ Homepage: https://github.com/visionmedia/node-cookie-signature
 
 Copyright (c) 2012–2024 LearnBoost <tj@learnboost.com> and other contributors;
 
+### `core-util-is@1.0.3`
+Homepage: https://github.com/isaacs/core-util-is
+
+Copyright Node.js contributors. All rights reserved.
+
 ### `cors@2.8.6`
 Homepage: https://github.com/expressjs/cors
 
@@ -7756,6 +8016,11 @@ Copyright (c) Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)
 Homepage: https://github.com/es-shims/dunder-proto#readme
 
 Copyright (c) 2024 ECMAScript Shims
+
+### `e-virt-table@1.4.18`
+Homepage: https://github.com/laichuangwen/e-virt-table
+
+Copyright (c) 2024 ewen
 
 ### `ee-first@1.1.1`
 Homepage: https://github.com/jonathanong/ee-first
@@ -8258,6 +8523,11 @@ Homepage: https://github.com/nodeca/image-blob-reduce
 
 Copyright (C) 2020 by authors
 
+### `immediate@3.0.6`
+Homepage: https://github.com/calvinmetcalf/immediate
+
+Copyright (c) 2012 Barnesandnoble.com, llc, Donavon West, Domenic Denicola, Brian Cavalier
+
 ### `immutable@4.3.9`
 Homepage: https://immutable-js.com
 
@@ -8435,6 +8705,11 @@ Homepage: https://github.com/sindresorhus/is-wsl
 
 Copyright (c) Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)
 
+### `isarray@1.0.0`
+Homepage: https://github.com/juliangruber/isarray
+
+_(No LICENSE file in package; SPDX identifier in `package.json` is the sole declared grant.)_
+
 ### `isomorphic.js@0.2.5`
 Homepage: https://github.com/dmonad/isomorphic.js#readme
 
@@ -8530,6 +8805,11 @@ Homepage: https://github.com/jprichardson/node-jsonfile
 
 Copyright (c) 2012-2015, JP Richardson <jprichardson@gmail.com>
 
+### `jszip@3.10.2`
+Homepage: https://github.com/Stuk/jszip
+
+_(No LICENSE file in package; SPDX identifier in `package.json` is the sole declared grant.)_
+
 ### `kapsule@1.16.3`
 Homepage: https://github.com/vasturiano/kapsule
 
@@ -8584,6 +8864,11 @@ Copyright (c) Sindre Sorhus <sindresorhus@gmail.com> (sindresorhus.com)
 Homepage: https://github.com/dmonad/lib0#readme
 
 Copyright (c) 2019 Kevin Jahns <kevin.jahns@protonmail.com>.
+
+### `lie@3.3.0`
+Homepage: https://github.com/calvinmetcalf/lie
+
+_(LICENSE file present but no auto-extractable copyright line; refer to the package source for canonical attribution.)_
 
 ### `lilconfig@3.1.3`
 Homepage: https://github.com/antonk52/lilconfig
@@ -9229,6 +9514,11 @@ Homepage: https://github.com/nodeca/pako
 
 Copyright (C) 2014-2017 by Vitaly Puzrin and Andrei Tuputcyn
 
+### `pako@1.0.11`
+Homepage: https://github.com/nodeca/pako
+
+Copyright (C) 2014-2017 by Vitaly Puzrin and Andrei Tuputcyn
+
 ### `papaparse@5.5.4`
 Homepage: https://www.papaparse.com/
 
@@ -9444,6 +9734,11 @@ Homepage: https://github.com/FormidableLabs/prism-react-renderer
 
 Copyright (c) 2018 Nearform
 
+### `process-nextick-args@2.0.1`
+Homepage: https://github.com/calvinmetcalf/process-nextick-args
+
+_(LICENSE file present but no auto-extractable copyright line; refer to the package source for canonical attribution.)_
+
 ### `process-warning@5.0.0`
 Homepage: https://github.com/fastify/fastify-warning#readme
 
@@ -9649,6 +9944,12 @@ Homepage: https://github.com/theKashey/react-style-singleton#readme
 
 Copyright (c) 2017 Anton Korzunov
 
+### `readable-stream@2.3.8`
+Homepage: https://github.com/nodejs/readable-stream
+
+Copyright Node.js contributors. All rights reserved.
+Copyright Joyent, Inc. and other Node contributors. All rights reserved.
+
 ### `readable-stream@3.6.2`
 Homepage: https://github.com/nodejs/readable-stream
 
@@ -9840,6 +10141,11 @@ Homepage: https://github.com/feross/run-parallel
 
 Copyright (c) Feross Aboukhadijeh
 
+### `safe-buffer@5.1.2`
+Homepage: https://github.com/feross/safe-buffer
+
+Copyright (c) Feross Aboukhadijeh
+
 ### `safe-buffer@5.2.1`
 Homepage: https://github.com/feross/safe-buffer
 
@@ -9882,6 +10188,11 @@ Copyright (c) 2012 TJ Holowaychuk Copyright (c) 2014-2022 Douglas Christopher Wi
 Homepage: https://github.com/expressjs/serve-static
 
 Copyright (c) 2010 Sencha Inc. Copyright (c) 2011 LearnBoost Copyright (c) 2011 TJ Holowaychuk Copyright (c) 2014-2016 Douglas Christopher Wilson
+
+### `setimmediate@1.0.5`
+Homepage: https://github.com/YuzuJS/setImmediate
+
+Copyright (c) 2012 Barnesandnoble.com, llc, Donavon West, and Domenic Denicola
 
 ### `shadcn@4.13.0`
 Homepage: https://github.com/shadcn-ui/ui
@@ -10003,6 +10314,12 @@ Copyright (c) Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)
 Homepage: https://github.com/sindresorhus/string-width
 
 Copyright (c) Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)
+
+### `string_decoder@1.1.1`
+Homepage: https://github.com/nodejs/string_decoder
+
+Copyright Node.js contributors. All rights reserved.
+Copyright Joyent, Inc. and other Node contributors. All rights reserved.
 
 ### `string_decoder@1.3.0`
 Homepage: https://github.com/nodejs/string_decoder
@@ -10314,6 +10631,11 @@ Copyright (c) 2017 Anton Korzunov
 Homepage: https://github.com/facebook/react
 
 Copyright (c) Meta Platforms, Inc. and affiliates.
+
+### `utif@3.1.0`
+Homepage: https://github.com/photopea/UTIF.js
+
+Copyright (c) 2017 Photopea
 
 ### `util-deprecate@1.0.2`
 Homepage: https://github.com/TooTallNate/util-deprecate
@@ -11073,6 +11395,11 @@ Homepage: https://github.com/mixmark-io/domino
 
 Copyright (c) 2011 The Mozilla Foundation.
 
+### `dingbat-to-unicode@1.0.2`
+Homepage: https://github.com/mwilliamson/dingbat-to-unicode#readme
+
+Copyright (c) 2021, Michael Williamson
+
 ### `dotenv@17.4.2`
 Homepage: https://github.com/motdotla/dotenv#readme
 
@@ -11177,24 +11504,6 @@ The following packages are patched in this repository via pnpm's `patchedDepende
 
 | Package | Patch file |
 | --- | --- |
-| `@handlewithcare/remark-prosemirror@0.1.5` | `patches/@handlewithcare%2Fremark-prosemirror@0.1.5.patch` |
-| `@hocuspocus/provider@4.0.0-rc.1` | `patches/@hocuspocus%2Fprovider@4.0.0-rc.1.patch` |
-| `@lingui/core@6.5.0` | `patches/@lingui%2Fcore@6.5.0.patch` |
-| `@pierre/diffs@1.3.6` | `patches/@pierre%2Fdiffs@1.3.6.patch` |
-| `@pierre/trees@1.0.0-beta.4` | `patches/@pierre%2Ftrees@1.0.0-beta.4.patch` |
-| `@radix-ui/react-tooltip@1.2.8` | `patches/@radix-ui__react-tooltip@1.2.8.patch` |
-| `@tiptap/extension-drag-handle@3.22.3` | `patches/@tiptap%2Fextension-drag-handle@3.22.3.patch` |
-| `@tiptap/y-tiptap@3.0.3` | `patches/@tiptap%2Fy-tiptap@3.0.3.patch` |
-| `@xterm/xterm@6.0.0` | `patches/@xterm%2Fxterm@6.0.0.patch` |
-| `cmdk@1.1.1` | `patches/cmdk@1.1.1.patch` |
-| `just-bash@2.14.5` | `patches/just-bash@2.14.5.patch` |
-| `react-medium-image-zoom@5.4.3` | `patches/react-medium-image-zoom@5.4.3.patch` |
-| `react-resizable-panels@4.12.1` | `patches/react-resizable-panels@4.12.1.patch` |
-| `signal-exit@3.0.7` | `patches/signal-exit@3.0.7.patch` |
-| `signal-exit@4.1.0` | `patches/signal-exit@4.1.0.patch` |
-| `sirv@3.0.2` | `patches/sirv@3.0.2.patch` |
-| `y-indexeddb@9.0.12` | `patches/y-indexeddb@9.0.12.patch` |
-| `y-prosemirror@1.3.7` | `patches/y-prosemirror@1.3.7.patch` |
 
 ---
 

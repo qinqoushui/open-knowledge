@@ -1154,6 +1154,12 @@ msgstr "存取已儲存的 API 金鑰逾時。請等待憑證儲存區操作完�
 msgid "Access token"
 msgstr "存取權杖"
 
+msgid "AccessKey"
+msgstr ""
+
+msgid "ACL"
+msgstr ""
+
 msgid "Actions for {label}"
 msgstr "{label} 的動作"
 
@@ -1982,6 +1988,9 @@ msgstr "為這個專案瀏覽或上傳技能。"
 msgid "Browse your repos:"
 msgstr "瀏覽你的儲存庫："
 
+msgid "Bucket"
+msgstr ""
+
 msgid "Bug report {0}"
 msgstr "錯誤回報 {0}"
 
@@ -2686,6 +2695,9 @@ msgstr "已以 @{login} 的身分連接到 {host}"
 msgid "Connected to GitHub"
 msgstr "已連接到 GitHub"
 
+msgid "Connected."
+msgstr ""
+
 msgid "Connecting"
 msgstr "正在連線"
 
@@ -2700,6 +2712,9 @@ msgstr "連線已中斷"
 
 msgid "Connection error — try again"
 msgstr "連線出錯——請再試一次"
+
+msgid "Connection failed: {0}"
+msgstr ""
 
 msgid "Connection lost — keep this tab open, your edits will sync when reconnected"
 msgstr "連線中斷——請讓這個分頁保持開啟，重新連上後你的編輯就會同步"
@@ -3156,6 +3171,9 @@ msgstr "無法將 {skillName} 放入 {root}：{0}"
 
 msgid "Couldn't prepare this project for publish."
 msgstr "無法為發布準備這個專案。"
+
+msgid "Couldn't preview this file. Use Open file."
+msgstr ""
 
 msgid "Couldn't pull from GitHub. Check your connection and sign-in, then retry."
 msgstr "無法從 GitHub 拉取。請檢查你的網路連線和登入狀態，然後再試一次。"
@@ -4326,6 +4344,9 @@ msgstr "輸入 git 連線的主機名稱，可加上選用的 :port，不要包�
 msgid "Enter the public origin your tunnel serves, for example https://notes.example.com"
 msgstr "輸入你的通道所提供服務的公開來源，例如 https://notes.example.com"
 
+msgid "Enter the SecretKey"
+msgstr ""
+
 msgctxt "settings search keyword"
 msgid "enterprise"
 msgstr "企業版"
@@ -4482,6 +4503,9 @@ msgstr "移到垃圾桶後的清理失敗"
 
 msgid "Failed to clean up pending {kind}"
 msgstr "清理待處理的{kind}失敗"
+
+msgid "Failed to clear the SecretKey — {0}"
+msgstr ""
 
 msgid "Failed to create file"
 msgstr "建立檔案失敗"
@@ -4657,6 +4681,9 @@ msgstr "儲存 Slidev 設定失敗"
 msgid "Failed to save the schema field"
 msgstr "儲存結構描述欄位失敗"
 
+msgid "Failed to save the SecretKey — {0}"
+msgstr ""
+
 msgid "Failed to save theme setting"
 msgstr "儲存主題設定失敗"
 
@@ -4668,6 +4695,9 @@ msgstr "儲存權杖失敗——請再試一次"
 
 msgid "Failed to update attachment location — {detail}"
 msgstr "更新附件位置失敗——{detail}"
+
+msgid "Failed to update image host settings — {0}"
+msgstr ""
 
 msgid "Failed to update markdownlint rules"
 msgstr "更新 markdownlint 規則失敗"
@@ -4918,6 +4948,12 @@ msgstr "正在跟著代理的編輯走"
 
 msgid "Footnote"
 msgstr "註腳"
+
+msgid "For example http://127.0.0.1:9000 for a local MinIO."
+msgstr ""
+
+msgid "Force path-style URLs (required by MinIO)"
+msgstr ""
 
 msgid "Force Reload"
 msgstr "強制重新載入"
@@ -5443,6 +5479,9 @@ msgstr "無法顯示圖片"
 msgid "Image couldn't be displayed: {errorLabel}"
 msgstr "無法顯示圖片：{errorLabel}"
 
+msgid "Image hosting"
+msgstr ""
+
 msgid "Image not found"
 msgstr "找不到圖片"
 
@@ -5893,6 +5932,9 @@ msgstr "保留原始檔案"
 msgid "Keep source"
 msgstr "保留來源"
 
+msgid "Keep the image as a local attachment when the upload fails"
+msgstr ""
+
 msgid "Keep the name to 64 characters or fewer."
 msgstr "名稱請控制在 64 個字元以內。"
 
@@ -5916,6 +5958,9 @@ msgstr "已保留你的內容"
 
 msgid "Key ending in {keyHint}"
 msgstr "以 {keyHint} 結尾的金鑰"
+
+msgid "Key prefix"
+msgstr ""
 
 msgid "Keyboard shortcuts available in the editor and workspace."
 msgstr "編輯器和工作區中可用的鍵盤快速鍵。"
@@ -7083,6 +7128,9 @@ msgstr "這個專案還沒有結構描述檔案——建立一個就能開始驗
 msgid "No schemas match your search."
 msgstr "沒有結構描述符合你的搜尋。"
 
+msgid "No SecretKey saved yet."
+msgstr ""
+
 msgid "No settings found"
 msgstr "找不到設定項目"
 
@@ -7247,6 +7295,9 @@ msgstr "有編號的項目清單。"
 msgid "Object"
 msgstr "物件"
 
+msgid "Objects are stored as <prefix><md5>.<ext>."
+msgstr ""
+
 msgid "Occurrences of {localizedFirstMessage}"
 msgstr "{localizedFirstMessage} 的出現位置"
 
@@ -7321,6 +7372,9 @@ msgstr "只允許 PNG、JPEG 或 WebP 圖片。"
 
 msgid "Only the current document uses <0>#{tag}</0>."
 msgstr "只有目前這份文件用到 <0>#{tag}</0>。"
+
+msgid "Only used when Public base URL is empty and the bucket is private. 0 disables presigning."
+msgstr ""
 
 msgid "Open"
 msgstr "開啟"
@@ -7818,6 +7872,9 @@ msgstr "在新分頁中開啟"
 msgid "Opens Settings → Skills Studio, where you link a whole folder into another so both agents read the same skills, and add custom skill roots."
 msgstr "開啟「設定 → 技能工作室」，在那裡你可以把整個資料夾連到另一個資料夾，讓兩個代理讀到相同的技能，也可以新增自訂的技能根目錄。"
 
+msgid "Optional canned ACL such as public-read. Leave empty when the bucket policy already allows anonymous reads."
+msgstr ""
+
 msgid "or create a new file <0/>"
 msgstr "或者新增一個檔案 <0/>"
 
@@ -8177,6 +8234,9 @@ msgstr "連接埠 {configuredPort} 正在使用中，因此伺服器改為在連
 msgid "Preferences"
 msgstr "偏好設定"
 
+msgid "Prefix written into documents, for example http://127.0.0.1:9000/ok-images. Leave empty to use the endpoint and bucket URL, or presigned URLs when enabled below."
+msgstr ""
+
 msgid "Preparing search"
 msgstr "正在準備搜尋"
 
@@ -8191,6 +8251,9 @@ msgstr "在獨立視窗中將文件展示為簡報。在文件的 frontmatter �
 
 msgid "Present a document as a slide deck in its own window. Works in the OpenKnowledge desktop app only, and needs the Slidev CLI, which you install separately. When on, it appears under Plugins in the sidebar."
 msgstr "在獨立視窗中將文件展示為簡報。僅能在 OpenKnowledge 桌面應用程式中使用，並需要另外安裝 Slidev CLI。啟用後會顯示在側邊欄的 Plugins 下。"
+
+msgid "Presigned URL lifetime (seconds)"
+msgstr ""
 
 msgid "Press <0>Space</0> or tap the blob to start"
 msgstr "按<0>空白鍵</0>或點擊 blob 開始"
@@ -8332,6 +8395,9 @@ msgstr "暫定"
 
 msgid "Public"
 msgstr "公開"
+
+msgid "Public base URL"
+msgstr ""
 
 msgid "Public repository"
 msgstr "公開儲存庫"
@@ -8593,6 +8659,9 @@ msgstr "參考 <0>{0}</0>"
 
 msgid "Reflecting…"
 msgstr "回味中…"
+
+msgid "Region"
+msgstr ""
 
 msgid "Reinstall"
 msgstr "重新安裝"
@@ -9199,8 +9268,17 @@ msgstr "儲存這則註解（Enter）"
 msgid "Saved"
 msgstr "已儲存"
 
+msgid "Saved — enter a new value to replace it"
+msgstr ""
+
 msgid "Saved as <0>{slug}.md</0>"
 msgstr "已儲存為 <0>{slug}.md</0>"
+
+msgid "Saved in .ok/local on this computer (credential store unavailable)."
+msgstr ""
+
+msgid "Saved in the OS credential store."
+msgstr ""
 
 msgid "Saved into this project's skills folder (e.g. <0>.agents/skills</0>), versioned alongside your project."
 msgstr "存到這個專案的技能資料夾中（例如 <0>.agents/skills</0>），和你的專案一起做版本管理。"
@@ -9369,6 +9447,12 @@ msgstr "正在搜尋文件"
 
 msgid "Second item"
 msgstr "第二項"
+
+msgid "SecretKey"
+msgstr ""
+
+msgid "SecretKey status unavailable."
+msgstr ""
 
 msgid "Section <0>(optional heading anchor)</0>"
 msgstr "章節 <0>（選填的標題錨點）</0>"
@@ -11142,6 +11226,9 @@ msgstr "這是二進位檔案，無法用文字方式顯示。"
 msgid "This file is too large to open in the built-in text editor (1 MB limit). Use Open file below to open it in another app."
 msgstr "這個檔案太大，無法在內建文字編輯器中開啟（上限 1 MB）。請用下面的「開啟檔案」在其他應用程式中開啟它。"
 
+msgid "This file is too large to preview here. Use Open file."
+msgstr ""
+
 msgid "This file was deleted on the current branch (delete-modify conflict)."
 msgstr "此檔案已在目前分支中刪除（delete-modify 衝突）。"
 
@@ -11337,6 +11424,9 @@ msgstr "此設定與 {peers} 共用，OpenKnowledge 無法在此處變更它。�
 
 msgid "This setup is shared with {peers}. Removing it here removes it for {peers} too."
 msgstr "此設定與 {peers} 共用。在此移除也會同時為 {peers} 移除。"
+
+msgid "This sheet is empty."
+msgstr ""
 
 msgid "This source bundles several skills — choose one, then Import."
 msgstr "這個來源包含好幾個技能——先選一個，再匯入。"
@@ -11834,8 +11924,17 @@ msgstr "上傳失敗：{message}"
 msgid "Upload from computer"
 msgstr "從電腦上傳"
 
+msgid "Upload images"
+msgstr ""
+
+msgid "Upload images to object storage"
+msgstr ""
+
 msgid "Upload may have succeeded but the sidebar is out of date — refresh to resync"
 msgstr "上傳可能已經成功，但側邊欄不是最新的——請重新整理以重新同步"
+
+msgid "Upload pasted images to MinIO or another S3-compatible bucket and insert the public URL instead of saving the file into this project."
+msgstr ""
 
 msgid "Upload skill"
 msgstr "上傳技能"
@@ -12135,6 +12234,9 @@ msgstr "新功能"
 
 msgid "When enabled, the agent opens or refreshes the preview after each edit. Disable if you manage your own preview window (OK Desktop, a browser tab on another display, etc.)."
 msgstr "開啟之後，代理每次編輯完都會開啟或重新整理預覽。如果你自己管理預覽視窗（OK 桌面版、另一台螢幕上的瀏覽器分頁等），可以把它關掉。"
+
+msgid "When off, pasted images keep using the attachment folder. This setting applies to this project on this computer only."
+msgstr ""
 
 msgid "When the agent runs its scheduled work."
 msgstr "代理執行排程工作的時間。"

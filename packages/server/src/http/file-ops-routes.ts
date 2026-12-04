@@ -37,6 +37,8 @@ import {
   UploadRequestSchema,
 } from '@inkeep/open-knowledge-core';
 import { formatRenameSubject } from '@inkeep/open-knowledge-core/shadow-repo-layout';
+import { fileTypeFromFile } from 'file-type';
+import { z } from 'zod';
 import type { SummaryResponse } from '../agent-write-summary.ts';
 import { ManagedRenameCollisionError } from '../apply-managed-rename.ts';
 import { isConfigDoc, isSystemDoc } from '../cc1-broadcast.ts';
@@ -61,6 +63,8 @@ import {
   PrivateStateSymlinkError,
 } from '../fs-safety.ts';
 import { classifyFsPath, normalizeFsPath } from '../fs-traced.ts';
+import { ImageHostError } from '../image-host/s3.ts';
+import type { ImageHostService } from '../image-host/service.ts';
 import type { PinoLogger } from '../logger.ts';
 import { createMultipartParser, type MultipartParser } from '../multipart.ts';
 import { type AssetService, AttachmentFolderPathConfigError } from '../services/assets.ts';
@@ -278,6 +282,7 @@ export interface FileOpsRouteDeps {
   commitOkArtifactWrite: (context: string) => Promise<unknown>;
   fileOpsService: FileOpsService;
   assetService: AssetService;
+  imageHostService?: ImageHostService | undefined;
   extractAgentIdentity: (body: Record<string, unknown>) => {
     rawAgentId: string | undefined;
     agentId: string;
@@ -361,6 +366,7 @@ export function createFileOpsRoutes(deps: FileOpsRouteDeps): ApiRouteGroup {
     commitOkArtifactWrite,
     fileOpsService,
     assetService,
+    imageHostService,
     extractAgentIdentity,
     recordDerivedDocumentBestEffort,
     invalidateReferencedAssetsCache,
@@ -1383,6 +1389,7 @@ export function createFileOpsRoutes(deps: FileOpsRouteDeps): ApiRouteGroup {
 
     const {
       filename,
+      mimeType,
       tempPath,
       sha,
       byteLength,
@@ -1460,6 +1467,69 @@ export function createFileOpsRoutes(deps: FileOpsRouteDeps): ApiRouteGroup {
         { handler: 'upload-asset' },
       );
       return;
+    }
+
+    if (imageHostService && mimeType.startsWith('image/')) {
+      const settings = await imageHostService.readSettings().catch((err: unknown) => {
+        log.warn({ err }, '[upload] could not read image-host settings');
+        return null;
+      });
+      if (settings) {
+        try {
+          const detected = await fileTypeFromFile(tempPath).catch(() => undefined);
+          const uploaded = await imageHostService.upload({
+            tempPath,
+            mimeType,
+            filename,
+            ...(detected ? { extension: detected.ext } : {}),
+          });
+          cleanupTempfile();
+          log.info(
+            {
+              event: 'upload',
+              endpoint: req.url ?? '/api/upload',
+              agentId,
+              agentName,
+              dedup: uploaded.deduped,
+              mime: mimeType,
+              size: byteLength,
+              key: uploaded.key,
+              httpStatus: 200,
+            },
+            uploaded.deduped ? '[upload] image-host dedup hit' : '[upload] image-host write ok',
+          );
+          successResponse(
+            res,
+            200,
+            UploadAssetSuccessSchema,
+            {
+              src: uploaded.url,
+              deduped: uploaded.deduped,
+              source: 'image-host',
+              key: uploaded.key,
+              md5: uploaded.md5,
+            },
+            { handler: 'upload-asset' },
+          );
+          return;
+        } catch (err) {
+          log.warn(
+            { err, fallback: settings.fallbackToLocal },
+            '[upload] image-host upload failed',
+          );
+          if (!settings.fallbackToLocal) {
+            cleanupTempfile();
+            errorResponse(
+              res,
+              502,
+              'urn:ok:error:storage-error',
+              'Failed to upload the image to the configured image host.',
+              { handler: 'upload-asset', cause: err },
+            );
+            return;
+          }
+        }
+      }
     }
 
     const outcome = await assetService.storeUpload({
@@ -1598,6 +1668,155 @@ export function createFileOpsRoutes(deps: FileOpsRouteDeps): ApiRouteGroup {
     }
   }
 
+  const ImageHostStatusSchema = z.object({
+    configured: z.boolean(),
+    backend: z.enum(['keyring', 'file']),
+  });
+  const ImageHostTestSuccessSchema = ImageHostStatusSchema.extend({ ok: z.literal(true) });
+  const ImageHostSecretRequestSchema = z.object({ secret: z.string().min(1) });
+
+  async function handleImageHostSecretStatus(
+    req: IncomingMessage,
+    res: ServerResponse,
+  ): Promise<void> {
+    if (req.method !== 'GET') {
+      errorResponse(res, 405, 'urn:ok:error:method-not-allowed', 'Method not allowed.', {
+        handler: 'image-host-secret',
+        extraHeaders: { Allow: 'GET, POST, DELETE' },
+      });
+      return;
+    }
+    if (!imageHostService) {
+      errorResponse(res, 503, 'urn:ok:error:doc-not-available', 'Image hosting is unavailable.', {
+        handler: 'image-host-secret',
+      });
+      return;
+    }
+    try {
+      const status = await imageHostService.secretStatus();
+      successResponse(res, 200, ImageHostStatusSchema, status, { handler: 'image-host-secret' });
+    } catch (err) {
+      errorResponse(
+        res,
+        500,
+        'urn:ok:error:internal-server-error',
+        'Could not read the image-host secret status.',
+        { handler: 'image-host-secret', cause: err },
+      );
+    }
+  }
+
+  const handleImageHostSecretSet = withValidation(
+    ImageHostSecretRequestSchema,
+    async (_req, res, body) => {
+      if (!imageHostService) {
+        errorResponse(res, 503, 'urn:ok:error:doc-not-available', 'Image hosting is unavailable.', {
+          handler: 'image-host-secret',
+        });
+        return;
+      }
+      try {
+        const backend = await imageHostService.setSecret(body.secret);
+        successResponse(
+          res,
+          200,
+          ImageHostStatusSchema,
+          { configured: true, backend },
+          { handler: 'image-host-secret' },
+        );
+      } catch (err) {
+        errorResponse(
+          res,
+          500,
+          'urn:ok:error:internal-server-error',
+          'Could not save the image-host secret.',
+          { handler: 'image-host-secret', cause: err },
+        );
+      }
+    },
+    { handler: 'image-host-secret', method: 'POST' },
+  );
+
+  async function handleImageHostSecretClear(
+    req: IncomingMessage,
+    res: ServerResponse,
+  ): Promise<void> {
+    if (req.method !== 'DELETE') {
+      errorResponse(res, 405, 'urn:ok:error:method-not-allowed', 'Method not allowed.', {
+        handler: 'image-host-secret',
+        extraHeaders: { Allow: 'GET, POST, DELETE' },
+      });
+      return;
+    }
+    if (!imageHostService) {
+      errorResponse(res, 503, 'urn:ok:error:doc-not-available', 'Image hosting is unavailable.', {
+        handler: 'image-host-secret',
+      });
+      return;
+    }
+    try {
+      await imageHostService.clearSecret();
+      const status = await imageHostService.secretStatus();
+      successResponse(res, 200, ImageHostStatusSchema, status, { handler: 'image-host-secret' });
+    } catch (err) {
+      errorResponse(
+        res,
+        500,
+        'urn:ok:error:internal-server-error',
+        'Could not clear the image-host secret.',
+        { handler: 'image-host-secret', cause: err },
+      );
+    }
+  }
+
+  async function handleImageHostSecret(req: IncomingMessage, res: ServerResponse): Promise<void> {
+    if (req.method === 'DELETE') {
+      await handleImageHostSecretClear(req, res);
+      return;
+    }
+    if (req.method === 'POST') {
+      await handleImageHostSecretSet(req, res);
+      return;
+    }
+    await handleImageHostSecretStatus(req, res);
+  }
+
+  async function handleImageHostTest(req: IncomingMessage, res: ServerResponse): Promise<void> {
+    if (req.method !== 'POST') {
+      errorResponse(res, 405, 'urn:ok:error:method-not-allowed', 'Method not allowed.', {
+        handler: 'image-host-test',
+        extraHeaders: { Allow: 'POST' },
+      });
+      return;
+    }
+    if (!imageHostService) {
+      errorResponse(res, 503, 'urn:ok:error:doc-not-available', 'Image hosting is unavailable.', {
+        handler: 'image-host-test',
+      });
+      return;
+    }
+    try {
+      await imageHostService.testConnection();
+      const status = await imageHostService.secretStatus();
+      successResponse(
+        res,
+        200,
+        ImageHostTestSuccessSchema,
+        { ok: true, configured: true, backend: status.backend },
+        { handler: 'image-host-test' },
+      );
+    } catch (err) {
+      const notConfigured = err instanceof ImageHostError && err.code === 'not_configured';
+      errorResponse(
+        res,
+        notConfigured ? 400 : 502,
+        notConfigured ? 'urn:ok:error:invalid-request' : 'urn:ok:error:storage-error',
+        notConfigured ? 'Image hosting is not configured.' : 'Could not connect to the image host.',
+        { handler: 'image-host-test', cause: err },
+      );
+    }
+  }
+
   return createApiRouteGroup(
     {
       '/api/create-page': handleCreatePage,
@@ -1607,6 +1826,8 @@ export function createFileOpsRoutes(deps: FileOpsRouteDeps): ApiRouteGroup {
       '/api/delete-path': handleDeletePath,
       '/api/trash/cleanup': handleTrashCleanup,
       '/api/upload': handleUploadAsset,
+      '/api/image-host/secret': handleImageHostSecret,
+      '/api/image-host/test': handleImageHostTest,
     },
     {
       mutating: [
@@ -1617,6 +1838,8 @@ export function createFileOpsRoutes(deps: FileOpsRouteDeps): ApiRouteGroup {
         '/api/delete-path',
         '/api/trash/cleanup',
         '/api/upload',
+        '/api/image-host/secret',
+        '/api/image-host/test',
       ],
     },
   );

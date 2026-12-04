@@ -1150,6 +1150,12 @@ msgstr "Waktu akses ke kunci API yang disimpan habis. Tunggu operasi penyimpanan
 msgid "Access token"
 msgstr "Token akses"
 
+msgid "AccessKey"
+msgstr ""
+
+msgid "ACL"
+msgstr ""
+
 msgid "Actions for {label}"
 msgstr "Tindakan untuk {label}"
 
@@ -1978,6 +1984,9 @@ msgstr "Telusuri atau unggah sebuah keterampilan untuk proyek ini."
 msgid "Browse your repos:"
 msgstr "Jelajahi repo Anda:"
 
+msgid "Bucket"
+msgstr ""
+
 msgid "Bug report {0}"
 msgstr "Laporan bug {0}"
 
@@ -2682,6 +2691,9 @@ msgstr "Terhubung ke {host} sebagai @{login}"
 msgid "Connected to GitHub"
 msgstr "Terhubung ke GitHub"
 
+msgid "Connected."
+msgstr ""
+
 msgid "Connecting"
 msgstr "Menghubungkan"
 
@@ -2696,6 +2708,9 @@ msgstr "Koneksi terputus"
 
 msgid "Connection error — try again"
 msgstr "Galat koneksi — coba lagi"
+
+msgid "Connection failed: {0}"
+msgstr ""
 
 msgid "Connection lost — keep this tab open, your edits will sync when reconnected"
 msgstr "Koneksi hilang — biarkan tab ini terbuka, suntingan Anda akan tersinkron saat tersambung kembali"
@@ -3152,6 +3167,9 @@ msgstr "Tidak dapat menempatkan {skillName} di {root}: {0}"
 
 msgid "Couldn't prepare this project for publish."
 msgstr "Tidak dapat menyiapkan proyek ini untuk diterbitkan."
+
+msgid "Couldn't preview this file. Use Open file."
+msgstr ""
 
 msgid "Couldn't pull from GitHub. Check your connection and sign-in, then retry."
 msgstr "Tidak bisa melakukan pull dari GitHub. Periksa koneksi dan status masuk Anda, lalu coba lagi."
@@ -4322,6 +4340,9 @@ msgstr "Masukkan nama host yang dihubungi git, dengan :port opsional dan tanpa s
 msgid "Enter the public origin your tunnel serves, for example https://notes.example.com"
 msgstr "Masukkan origin publik yang dilayani tunnel Anda, misalnya https://notes.example.com"
 
+msgid "Enter the SecretKey"
+msgstr ""
+
 msgctxt "settings search keyword"
 msgid "enterprise"
 msgstr "enterprise"
@@ -4478,6 +4499,9 @@ msgstr "Gagal membersihkan setelah pemindahan ke tempat sampah"
 
 msgid "Failed to clean up pending {kind}"
 msgstr "Gagal membersihkan {kind} yang tertunda"
+
+msgid "Failed to clear the SecretKey — {0}"
+msgstr ""
 
 msgid "Failed to create file"
 msgstr "Gagal membuat berkas"
@@ -4653,6 +4677,9 @@ msgstr "Gagal menyimpan pengaturan Slidev"
 msgid "Failed to save the schema field"
 msgstr "Gagal menyimpan bidang skema"
 
+msgid "Failed to save the SecretKey — {0}"
+msgstr ""
+
 msgid "Failed to save theme setting"
 msgstr "Gagal menyimpan pengaturan tema"
 
@@ -4664,6 +4691,9 @@ msgstr "Gagal menyimpan token — coba lagi"
 
 msgid "Failed to update attachment location — {detail}"
 msgstr "Gagal memperbarui lokasi lampiran — {detail}"
+
+msgid "Failed to update image host settings — {0}"
+msgstr ""
 
 msgid "Failed to update markdownlint rules"
 msgstr "Gagal memperbarui aturan markdownlint"
@@ -4914,6 +4944,12 @@ msgstr "Mengikuti suntingan agen"
 
 msgid "Footnote"
 msgstr "Catatan kaki"
+
+msgid "For example http://127.0.0.1:9000 for a local MinIO."
+msgstr ""
+
+msgid "Force path-style URLs (required by MinIO)"
+msgstr ""
 
 msgid "Force Reload"
 msgstr "Muat Ulang Paksa"
@@ -5439,6 +5475,9 @@ msgstr "Gambar tidak dapat ditampilkan"
 msgid "Image couldn't be displayed: {errorLabel}"
 msgstr "Gambar tidak dapat ditampilkan: {errorLabel}"
 
+msgid "Image hosting"
+msgstr ""
+
 msgid "Image not found"
 msgstr "Gambar tidak ditemukan"
 
@@ -5889,6 +5928,9 @@ msgstr "Simpan berkas asli"
 msgid "Keep source"
 msgstr "Simpan sumbernya"
 
+msgid "Keep the image as a local attachment when the upload fails"
+msgstr ""
+
 msgid "Keep the name to 64 characters or fewer."
 msgstr "Nama harus 64 karakter atau kurang."
 
@@ -5912,6 +5954,9 @@ msgstr "Konten Anda dipertahankan"
 
 msgid "Key ending in {keyHint}"
 msgstr "Kunci yang berakhiran {keyHint}"
+
+msgid "Key prefix"
+msgstr ""
 
 msgid "Keyboard shortcuts available in the editor and workspace."
 msgstr "Pintasan papan ketik yang tersedia di penyunting dan ruang kerja."
@@ -7079,6 +7124,9 @@ msgstr "Belum ada berkas skema di proyek ini — buat satu untuk mulai memvalida
 msgid "No schemas match your search."
 msgstr "Tidak ada skema yang cocok dengan pencarian Anda."
 
+msgid "No SecretKey saved yet."
+msgstr ""
+
 msgid "No settings found"
 msgstr "Tidak ada pengaturan yang ditemukan"
 
@@ -7243,6 +7291,9 @@ msgstr "Daftar item bernomor."
 msgid "Object"
 msgstr "Objek"
 
+msgid "Objects are stored as <prefix><md5>.<ext>."
+msgstr ""
+
 msgid "Occurrences of {localizedFirstMessage}"
 msgstr "Kemunculan {localizedFirstMessage}"
 
@@ -7317,6 +7368,9 @@ msgstr "Hanya gambar PNG, JPEG, atau WebP yang diizinkan."
 
 msgid "Only the current document uses <0>#{tag}</0>."
 msgstr "Hanya dokumen saat ini yang memakai <0>#{tag}</0>."
+
+msgid "Only used when Public base URL is empty and the bucket is private. 0 disables presigning."
+msgstr ""
 
 msgid "Open"
 msgstr "Buka"
@@ -7814,6 +7868,9 @@ msgstr "Terbuka di tab baru"
 msgid "Opens Settings → Skills Studio, where you link a whole folder into another so both agents read the same skills, and add custom skill roots."
 msgstr "Membuka Pengaturan → Studio Keterampilan, tempat Anda menautkan satu folder utuh ke folder lain agar kedua agen membaca keterampilan yang sama, dan menambahkan akar keterampilan khusus."
 
+msgid "Optional canned ACL such as public-read. Leave empty when the bucket policy already allows anonymous reads."
+msgstr ""
+
 msgid "or create a new file <0/>"
 msgstr "atau buat berkas baru <0/>"
 
@@ -8173,6 +8230,9 @@ msgstr "Port {configuredPort} sedang digunakan, jadi server berjalan di port {bo
 msgid "Preferences"
 msgstr "Preferensi"
 
+msgid "Prefix written into documents, for example http://127.0.0.1:9000/ok-images. Leave empty to use the endpoint and bucket URL, or presigned URLs when enabled below."
+msgstr ""
+
 msgid "Preparing search"
 msgstr "Menyiapkan pencarian"
 
@@ -8187,6 +8247,9 @@ msgstr "Tampilkan dokumen sebagai dek slide di jendela tersendiri. Tambahkan <0>
 
 msgid "Present a document as a slide deck in its own window. Works in the OpenKnowledge desktop app only, and needs the Slidev CLI, which you install separately. When on, it appears under Plugins in the sidebar."
 msgstr "Tampilkan dokumen sebagai dek slide di jendela tersendiri. Hanya berfungsi di aplikasi desktop OpenKnowledge dan memerlukan CLI Slidev yang dipasang terpisah. Saat aktif, muncul di Plugins pada bilah sisi."
+
+msgid "Presigned URL lifetime (seconds)"
+msgstr ""
 
 msgid "Press <0>Space</0> or tap the blob to start"
 msgstr "Tekan <0>Spasi</0> atau ketuk blob untuk mulai"
@@ -8328,6 +8391,9 @@ msgstr "sementara"
 
 msgid "Public"
 msgstr "Publik"
+
+msgid "Public base URL"
+msgstr ""
 
 msgid "Public repository"
 msgstr "Repositori publik"
@@ -8589,6 +8655,9 @@ msgstr "Referensi <0>{0}</0>"
 
 msgid "Reflecting…"
 msgstr "Merenungkan…"
+
+msgid "Region"
+msgstr ""
 
 msgid "Reinstall"
 msgstr "Pasang ulang"
@@ -9195,8 +9264,17 @@ msgstr "Simpan komentar ini (Enter)"
 msgid "Saved"
 msgstr "Tersimpan"
 
+msgid "Saved — enter a new value to replace it"
+msgstr ""
+
 msgid "Saved as <0>{slug}.md</0>"
 msgstr "Disimpan sebagai <0>{slug}.md</0>"
+
+msgid "Saved in .ok/local on this computer (credential store unavailable)."
+msgstr ""
+
+msgid "Saved in the OS credential store."
+msgstr ""
 
 msgid "Saved into this project's skills folder (e.g. <0>.agents/skills</0>), versioned alongside your project."
 msgstr "Disimpan ke folder keterampilan proyek ini (mis. <0>.agents/skills</0>), diberi versi bersama proyek Anda."
@@ -9365,6 +9443,12 @@ msgstr "Mencari dokumen"
 
 msgid "Second item"
 msgstr "Item kedua"
+
+msgid "SecretKey"
+msgstr ""
+
+msgid "SecretKey status unavailable."
+msgstr ""
 
 msgid "Section <0>(optional heading anchor)</0>"
 msgstr "Bagian <0>(jangkar judul opsional)</0>"
@@ -11138,6 +11222,9 @@ msgstr "Berkas ini biner dan tidak bisa ditampilkan sebagai teks."
 msgid "This file is too large to open in the built-in text editor (1 MB limit). Use Open file below to open it in another app."
 msgstr "Berkas ini terlalu besar untuk dibuka di penyunting teks bawaan (batas 1 MB). Gunakan Buka berkas di bawah untuk membukanya di aplikasi lain."
 
+msgid "This file is too large to preview here. Use Open file."
+msgstr ""
+
 msgid "This file was deleted on the current branch (delete-modify conflict)."
 msgstr "Berkas ini dihapus di cabang saat ini (konflik delete-modify)."
 
@@ -11333,6 +11420,9 @@ msgstr "Penyiapan ini dibagikan dengan {peers}, dan OpenKnowledge tidak dapat me
 
 msgid "This setup is shared with {peers}. Removing it here removes it for {peers} too."
 msgstr "Konfigurasi ini dibagikan dengan {peers}. Menghapusnya di sini juga menghapusnya untuk {peers}."
+
+msgid "This sheet is empty."
+msgstr ""
 
 msgid "This source bundles several skills — choose one, then Import."
 msgstr "Sumber ini memuat beberapa keterampilan — pilih satu, lalu Impor."
@@ -11830,8 +11920,17 @@ msgstr "Unggahan gagal: {message}"
 msgid "Upload from computer"
 msgstr "Unggah dari komputer"
 
+msgid "Upload images"
+msgstr ""
+
+msgid "Upload images to object storage"
+msgstr ""
+
 msgid "Upload may have succeeded but the sidebar is out of date — refresh to resync"
 msgstr "Unggahan mungkin berhasil tetapi bilah sisi tidak mutakhir — segarkan untuk menyinkronkan ulang"
+
+msgid "Upload pasted images to MinIO or another S3-compatible bucket and insert the public URL instead of saving the file into this project."
+msgstr ""
 
 msgid "Upload skill"
 msgstr "Unggah keterampilan"
@@ -12131,6 +12230,9 @@ msgstr "Yang baru"
 
 msgid "When enabled, the agent opens or refreshes the preview after each edit. Disable if you manage your own preview window (OK Desktop, a browser tab on another display, etc.)."
 msgstr "Ketika aktif, agennya membuka atau menyegarkan pratinjau setelah setiap suntingan. Nonaktifkan jika Anda mengelola jendela pratinjau Anda sendiri (OK Desktop, tab peramban di layar lain, dsb.)."
+
+msgid "When off, pasted images keep using the attachment folder. This setting applies to this project on this computer only."
+msgstr ""
 
 msgid "When the agent runs its scheduled work."
 msgstr "Kapan agennya menjalankan pekerjaan terjadwalnya."

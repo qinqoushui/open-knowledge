@@ -1154,6 +1154,12 @@ msgstr "访问已保存的 API 密钥超时。请等待凭据存储操作完成�
 msgid "Access token"
 msgstr "访问令牌"
 
+msgid "AccessKey"
+msgstr "AccessKey"
+
+msgid "ACL"
+msgstr "ACL"
+
 msgid "Actions for {label}"
 msgstr "{label} 的操作"
 
@@ -1982,6 +1988,9 @@ msgstr "为这个项目浏览或上传技能。"
 msgid "Browse your repos:"
 msgstr "浏览你的仓库："
 
+msgid "Bucket"
+msgstr "存储桶"
+
 msgid "Bug report {0}"
 msgstr "错误报告 {0}"
 
@@ -2686,6 +2695,9 @@ msgstr "已以 @{login} 身份连接到 {host}"
 msgid "Connected to GitHub"
 msgstr "已连接到 GitHub"
 
+msgid "Connected."
+msgstr "已连接。"
+
 msgid "Connecting"
 msgstr "正在连接"
 
@@ -2700,6 +2712,9 @@ msgstr "连接已断开"
 
 msgid "Connection error — try again"
 msgstr "连接出错——请重试"
+
+msgid "Connection failed: {0}"
+msgstr "连接失败：{0}"
 
 msgid "Connection lost — keep this tab open, your edits will sync when reconnected"
 msgstr "连接已断开——请保持这个标签页打开，重新连接后你的编辑会同步"
@@ -3156,6 +3171,9 @@ msgstr "无法将 {skillName} 放入 {root}：{0}"
 
 msgid "Couldn't prepare this project for publish."
 msgstr "无法为发布准备此项目。"
+
+msgid "Couldn't preview this file. Use Open file."
+msgstr "无法预览此文件，请使用「打开文件」。"
 
 msgid "Couldn't pull from GitHub. Check your connection and sign-in, then retry."
 msgstr "无法从 GitHub 拉取。请检查你的网络连接和登录状态，然后重试。"
@@ -4326,6 +4344,9 @@ msgstr "输入 git 连接的主机名，可带可选的 :port，不要包含协�
 msgid "Enter the public origin your tunnel serves, for example https://notes.example.com"
 msgstr "输入你的隧道所服务的公开来源，例如 https://notes.example.com"
 
+msgid "Enter the SecretKey"
+msgstr "输入 SecretKey"
+
 msgctxt "settings search keyword"
 msgid "enterprise"
 msgstr "企业版"
@@ -4482,6 +4503,9 @@ msgstr "移到废纸篓后的清理失败"
 
 msgid "Failed to clean up pending {kind}"
 msgstr "清理待处理的{kind}失败"
+
+msgid "Failed to clear the SecretKey — {0}"
+msgstr "清除 SecretKey 失败 — {0}"
 
 msgid "Failed to create file"
 msgstr "创建文件失败"
@@ -4657,6 +4681,9 @@ msgstr "保存 Slidev 设置失败"
 msgid "Failed to save the schema field"
 msgstr "保存架构字段失败"
 
+msgid "Failed to save the SecretKey — {0}"
+msgstr "保存 SecretKey 失败 — {0}"
+
 msgid "Failed to save theme setting"
 msgstr "保存主题设置失败"
 
@@ -4668,6 +4695,9 @@ msgstr "保存令牌失败——请重试"
 
 msgid "Failed to update attachment location — {detail}"
 msgstr "更新附件位置失败——{detail}"
+
+msgid "Failed to update image host settings — {0}"
+msgstr "更新图床设置失败 — {0}"
 
 msgid "Failed to update markdownlint rules"
 msgstr "更新 markdownlint 规则失败"
@@ -4918,6 +4948,12 @@ msgstr "正在跟随智能体的编辑"
 
 msgid "Footnote"
 msgstr "脚注"
+
+msgid "For example http://127.0.0.1:9000 for a local MinIO."
+msgstr "例如本地 MinIO 使用 http://127.0.0.1:9000。"
+
+msgid "Force path-style URLs (required by MinIO)"
+msgstr "强制使用路径式 URL（MinIO 必需）"
 
 msgid "Force Reload"
 msgstr "强制重新加载"
@@ -5443,6 +5479,9 @@ msgstr "无法显示图片"
 msgid "Image couldn't be displayed: {errorLabel}"
 msgstr "无法显示图片：{errorLabel}"
 
+msgid "Image hosting"
+msgstr "图床"
+
 msgid "Image not found"
 msgstr "找不到图片"
 
@@ -5893,6 +5932,9 @@ msgstr "保留原文件"
 msgid "Keep source"
 msgstr "保留来源"
 
+msgid "Keep the image as a local attachment when the upload fails"
+msgstr "上传失败时仍把图片保存为本地附件"
+
 msgid "Keep the name to 64 characters or fewer."
 msgstr "名称请控制在 64 个字符以内。"
 
@@ -5916,6 +5958,9 @@ msgstr "已保留你的内容"
 
 msgid "Key ending in {keyHint}"
 msgstr "以 {keyHint} 结尾的密钥"
+
+msgid "Key prefix"
+msgstr "对象 Key 前缀"
 
 msgid "Keyboard shortcuts available in the editor and workspace."
 msgstr "编辑器和工作区中可用的键盘快捷键。"
@@ -7083,6 +7128,9 @@ msgstr "这个项目还没有架构文件——创建一个即可开始校验。
 msgid "No schemas match your search."
 msgstr "没有架构匹配你的搜索。"
 
+msgid "No SecretKey saved yet."
+msgstr "尚未保存 SecretKey。"
+
 msgid "No settings found"
 msgstr "没有找到设置项"
 
@@ -7247,6 +7295,9 @@ msgstr "带编号的项目列表。"
 msgid "Object"
 msgstr "对象"
 
+msgid "Objects are stored as <prefix><md5>.<ext>."
+msgstr "对象存储为 <prefix><md5>.<ext>。"
+
 msgid "Occurrences of {localizedFirstMessage}"
 msgstr "{localizedFirstMessage} 的出现位置"
 
@@ -7321,6 +7372,9 @@ msgstr "只允许 PNG、JPEG 或 WebP 图片。"
 
 msgid "Only the current document uses <0>#{tag}</0>."
 msgstr "只有当前文档使用 <0>#{tag}</0>。"
+
+msgid "Only used when Public base URL is empty and the bucket is private. 0 disables presigning."
+msgstr "仅当“公开访问前缀”为空且存储桶为私有桶时使用。0 表示禁用预签名。"
 
 msgid "Open"
 msgstr "打开"
@@ -7818,6 +7872,9 @@ msgstr "在新标签页中打开"
 msgid "Opens Settings → Skills Studio, where you link a whole folder into another so both agents read the same skills, and add custom skill roots."
 msgstr "打开「设置 → 技能工作室」，在那里你可以把整个文件夹链接到另一个文件夹，让两个智能体读取相同的技能，也可以添加自定义技能根目录。"
 
+msgid "Optional canned ACL such as public-read. Leave empty when the bucket policy already allows anonymous reads."
+msgstr "可选的预定义 ACL，例如 public-read。若存储桶策略已允许匿名读取，请留空。"
+
 msgid "or create a new file <0/>"
 msgstr "或者新建一个文件 <0/>"
 
@@ -8177,6 +8234,9 @@ msgstr "端口 {configuredPort} 正在使用中，因此服务器改为在端口
 msgid "Preferences"
 msgstr "偏好设置"
 
+msgid "Prefix written into documents, for example http://127.0.0.1:9000/ok-images. Leave empty to use the endpoint and bucket URL, or presigned URLs when enabled below."
+msgstr "写入文档的 URL 前缀，例如 http://127.0.0.1:9000/ok-images。留空时使用端点与存储桶地址，或在下方启用预签名 URL。"
+
 msgid "Preparing search"
 msgstr "正在准备搜索"
 
@@ -8191,6 +8251,9 @@ msgstr "在独立窗口中将文档演示为幻灯片。在文档的 frontmatter
 
 msgid "Present a document as a slide deck in its own window. Works in the OpenKnowledge desktop app only, and needs the Slidev CLI, which you install separately. When on, it appears under Plugins in the sidebar."
 msgstr "在独立窗口中将文档演示为幻灯片。仅在 OpenKnowledge 桌面应用中可用，并需要单独安装 Slidev CLI。启用后会显示在侧边栏的 Plugins 下。"
+
+msgid "Presigned URL lifetime (seconds)"
+msgstr "预签名 URL 有效期（秒）"
 
 msgid "Press <0>Space</0> or tap the blob to start"
 msgstr "按<0>空格</0>或点击 blob 开始"
@@ -8332,6 +8395,9 @@ msgstr "临时"
 
 msgid "Public"
 msgstr "公开"
+
+msgid "Public base URL"
+msgstr "公开访问前缀"
 
 msgid "Public repository"
 msgstr "公开仓库"
@@ -8593,6 +8659,9 @@ msgstr "参考 <0>{0}</0>"
 
 msgid "Reflecting…"
 msgstr "正在回味…"
+
+msgid "Region"
+msgstr "区域"
 
 msgid "Reinstall"
 msgstr "重新安装"
@@ -9199,8 +9268,17 @@ msgstr "保存这条评论（Enter）"
 msgid "Saved"
 msgstr "已保存"
 
+msgid "Saved — enter a new value to replace it"
+msgstr "已保存 — 输入新值可替换"
+
 msgid "Saved as <0>{slug}.md</0>"
 msgstr "已保存为 <0>{slug}.md</0>"
+
+msgid "Saved in .ok/local on this computer (credential store unavailable)."
+msgstr "已保存在本机 .ok/local 中（凭证存储不可用）。"
+
+msgid "Saved in the OS credential store."
+msgstr "已保存在操作系统凭证存储中。"
 
 msgid "Saved into this project's skills folder (e.g. <0>.agents/skills</0>), versioned alongside your project."
 msgstr "保存到这个项目的技能文件夹中（例如 <0>.agents/skills</0>），与项目一起做版本管理。"
@@ -9369,6 +9447,12 @@ msgstr "正在搜索文档"
 
 msgid "Second item"
 msgstr "第二项"
+
+msgid "SecretKey"
+msgstr "SecretKey"
+
+msgid "SecretKey status unavailable."
+msgstr "无法获取 SecretKey 状态。"
 
 msgid "Section <0>(optional heading anchor)</0>"
 msgstr "章节 <0>（可选的标题锚点）</0>"
@@ -11142,6 +11226,9 @@ msgstr "这是一个二进制文件，无法以文本形式显示。"
 msgid "This file is too large to open in the built-in text editor (1 MB limit). Use Open file below to open it in another app."
 msgstr "这个文件太大，无法在内置文本编辑器中打开（上限 1 MB）。请用下方的「打开文件」在其他应用中打开它。"
 
+msgid "This file is too large to preview here. Use Open file."
+msgstr "文件过大，无法在此预览，请使用「打开文件」。"
+
 msgid "This file was deleted on the current branch (delete-modify conflict)."
 msgstr "此文件已在当前分支中删除（delete-modify 冲突）。"
 
@@ -11337,6 +11424,9 @@ msgstr "此设置与 {peers} 共享，OpenKnowledge 无法在此处更改它。�
 
 msgid "This setup is shared with {peers}. Removing it here removes it for {peers} too."
 msgstr "此设置与 {peers} 共享。在此移除也会同时为 {peers} 移除。"
+
+msgid "This sheet is empty."
+msgstr "此工作表为空。"
 
 msgid "This source bundles several skills — choose one, then Import."
 msgstr "这个来源包含多个技能——请先选择一个，然后导入。"
@@ -11834,8 +11924,17 @@ msgstr "上传失败：{message}"
 msgid "Upload from computer"
 msgstr "从电脑上传"
 
+msgid "Upload images"
+msgstr "上传图片"
+
+msgid "Upload images to object storage"
+msgstr "上传图片到对象存储"
+
 msgid "Upload may have succeeded but the sidebar is out of date — refresh to resync"
 msgstr "上传可能已成功，但侧边栏不是最新的——请刷新以重新同步"
+
+msgid "Upload pasted images to MinIO or another S3-compatible bucket and insert the public URL instead of saving the file into this project."
+msgstr "把粘贴的图片上传到 MinIO 或其他兼容 S3 的存储桶，并把公开 URL 插入文档，而不是把文件保存到项目里。"
 
 msgid "Upload skill"
 msgstr "上传技能"
@@ -12135,6 +12234,9 @@ msgstr "新功能"
 
 msgid "When enabled, the agent opens or refreshes the preview after each edit. Disable if you manage your own preview window (OK Desktop, a browser tab on another display, etc.)."
 msgstr "开启后，智能体每次编辑后都会打开或刷新预览。如果你自己管理预览窗口（OK 桌面版、另一块显示器上的浏览器标签页等），可以关闭它。"
+
+msgid "When off, pasted images keep using the attachment folder. This setting applies to this project on this computer only."
+msgstr "关闭后，粘贴的图片仍保存到附件文件夹。此设置仅对这台电脑上的本项目生效。"
 
 msgid "When the agent runs its scheduled work."
 msgstr "智能体执行定时任务的时间。"

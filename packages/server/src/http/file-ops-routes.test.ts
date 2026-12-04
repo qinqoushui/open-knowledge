@@ -84,10 +84,12 @@ const FAMILY_PATHS = [
   '/api/delete-path',
   '/api/trash/cleanup',
   '/api/upload',
+  '/api/image-host/secret',
+  '/api/image-host/test',
 ];
 
 describe('createFileOpsRoutes table', () => {
-  test('registers exactly the seven file-ops paths', () => {
+  test('registers exactly the nine file-ops paths', () => {
     expect([...buildGroup().paths].sort()).toEqual([...FAMILY_PATHS].sort());
   });
 

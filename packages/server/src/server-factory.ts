@@ -21,6 +21,7 @@ import {
   CONFIG_DOC_NAME_PROJECT_LOCAL,
   CONFIG_DOC_NAME_USER,
   CONFIG_DOC_NAMES,
+  type Config,
   type ConfigDiagnosticsReport,
   type ConfigDocName,
   type ConfigIssue,
@@ -227,6 +228,7 @@ import { errnoCode } from './http/handler-utils.ts';
 import type { NativeApiHandle } from './http/http-app.ts';
 import type { LocalApiDispatch } from './http/local-api-dispatch.ts';
 import type { GeneratedIndexSettingsStatus } from './http/workspace-tools-routes.ts';
+import { createImageHostService } from './image-host/service.ts';
 import {
   scanGlobalInPlaceSkillsAsync,
   scanInPlaceSkillDirs,
@@ -915,6 +917,26 @@ export function createServer(options: ServerOptions): ServerInstance {
     }
     return project.value.content.attachmentFolderPath ?? DEFAULT_ATTACHMENT_FOLDER_PATH;
   }
+
+  function readImageHostConfig(): Config['imageHost'] {
+    const local = readConfigSafely({
+      absPath: resolveConfigPath('project-local', projectDir),
+      sideline: false,
+      warn: (message) => log.warn({ message }, '[config] could not read project-local config'),
+    });
+    if (!local.valid) {
+      log.warn(
+        {},
+        '[config] project-local imageHost unavailable (config invalid) — using defaults',
+      );
+    }
+    return local.value.imageHost;
+  }
+
+  const imageHostService = createImageHostService({
+    projectDir,
+    getConfig: readImageHostConfig,
+  });
 
   function readProjectAutoSyncMode(): { mode: SyncMode; source: SyncModeChangeSource } {
     const local = readConfigSafely({
@@ -2710,6 +2732,7 @@ export function createServer(options: ServerOptions): ServerInstance {
       serverInstanceId,
       getFileIndex: () => (watcher ? watcher.getFileIndex() : new Map()),
       getAttachmentFolderPath: readProjectAttachmentFolderPath,
+      imageHostService,
       getAllFilesIndex: () => (watcher ? watcher.getAllFilesIndex() : new Map()),
       getFileIndexGeneration: () => watcher?.getFileIndexGeneration() ?? 0,
       mutateFileIndex: (event) => {

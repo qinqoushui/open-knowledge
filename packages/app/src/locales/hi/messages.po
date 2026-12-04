@@ -1150,6 +1150,12 @@ msgstr "सहेजी गई API कुंजी तक पहुँचने 
 msgid "Access token"
 msgstr "पहुँच टोकन"
 
+msgid "AccessKey"
+msgstr ""
+
+msgid "ACL"
+msgstr ""
+
 msgid "Actions for {label}"
 msgstr "{label} के लिए क्रियाएँ"
 
@@ -1978,6 +1984,9 @@ msgstr "इस प्रोजेक्ट के लिए कोई स्क�
 msgid "Browse your repos:"
 msgstr "अपनी रिपॉज़िटरी ब्राउज़ करें:"
 
+msgid "Bucket"
+msgstr ""
+
 msgid "Bug report {0}"
 msgstr "बग रिपोर्ट {0}"
 
@@ -2682,6 +2691,9 @@ msgstr "{host} से @{login} के रूप में जुड़े"
 msgid "Connected to GitHub"
 msgstr "GitHub से जुड़ गया"
 
+msgid "Connected."
+msgstr ""
+
 msgid "Connecting"
 msgstr "जोड़ा जा रहा है"
 
@@ -2696,6 +2708,9 @@ msgstr "कनेक्शन टूट गया"
 
 msgid "Connection error — try again"
 msgstr "कनेक्शन त्रुटि — फिर कोशिश करें"
+
+msgid "Connection failed: {0}"
+msgstr ""
 
 msgid "Connection lost — keep this tab open, your edits will sync when reconnected"
 msgstr "कनेक्शन खो गया — यह टैब खुला रखें, फिर से जुड़ने पर आपके संपादन सिंक हो जाएँगे"
@@ -3152,6 +3167,9 @@ msgstr "{skillName} को {root} में नहीं रखा जा सक
 
 msgid "Couldn't prepare this project for publish."
 msgstr "इस प्रोजेक्ट को प्रकाशन के लिए तैयार नहीं किया जा सका।"
+
+msgid "Couldn't preview this file. Use Open file."
+msgstr ""
 
 msgid "Couldn't pull from GitHub. Check your connection and sign-in, then retry."
 msgstr "GitHub से नहीं खींचा जा सका। अपना कनेक्शन और साइन-इन जाँचें, फिर कोशिश करें।"
@@ -4322,6 +4340,9 @@ msgstr "वह होस्ट नाम दर्ज करें जिसस�
 msgid "Enter the public origin your tunnel serves, for example https://notes.example.com"
 msgstr "वह सार्वजनिक ऑरिजिन दर्ज करें जिसे आपका tunnel सर्व करता है, उदाहरण के लिए https://notes.example.com"
 
+msgid "Enter the SecretKey"
+msgstr ""
+
 msgctxt "settings search keyword"
 msgid "enterprise"
 msgstr "एंटरप्राइज़"
@@ -4478,6 +4499,9 @@ msgstr "ट्रैश के बाद सफ़ाई करने में 
 
 msgid "Failed to clean up pending {kind}"
 msgstr "लंबित {kind} की सफ़ाई करने में विफल"
+
+msgid "Failed to clear the SecretKey — {0}"
+msgstr ""
 
 msgid "Failed to create file"
 msgstr "फ़ाइल बनाने में विफल"
@@ -4653,6 +4677,9 @@ msgstr "Slidev सेटिंग सहेजी नहीं जा सकी"
 msgid "Failed to save the schema field"
 msgstr "स्कीमा फ़ील्ड सहेजने में विफल"
 
+msgid "Failed to save the SecretKey — {0}"
+msgstr ""
+
 msgid "Failed to save theme setting"
 msgstr "थीम सेटिंग सहेजने में विफल"
 
@@ -4664,6 +4691,9 @@ msgstr "टोकन सहेजने में विफल — फिर क
 
 msgid "Failed to update attachment location — {detail}"
 msgstr "संलग्नक स्थान अपडेट करने में विफल — {detail}"
+
+msgid "Failed to update image host settings — {0}"
+msgstr ""
 
 msgid "Failed to update markdownlint rules"
 msgstr "markdownlint नियम अपडेट करने में विफल"
@@ -4914,6 +4944,12 @@ msgstr "एजेंट के संपादन का अनुसरण क�
 
 msgid "Footnote"
 msgstr "फ़ुटनोट"
+
+msgid "For example http://127.0.0.1:9000 for a local MinIO."
+msgstr ""
+
+msgid "Force path-style URLs (required by MinIO)"
+msgstr ""
 
 msgid "Force Reload"
 msgstr "बलपूर्वक फिर से लोड करें"
@@ -5439,6 +5475,9 @@ msgstr "छवि दिखाई नहीं जा सकी"
 msgid "Image couldn't be displayed: {errorLabel}"
 msgstr "छवि दिखाई नहीं जा सकी: {errorLabel}"
 
+msgid "Image hosting"
+msgstr ""
+
 msgid "Image not found"
 msgstr "छवि नहीं मिली"
 
@@ -5889,6 +5928,9 @@ msgstr "मूल फ़ाइल रखें"
 msgid "Keep source"
 msgstr "स्रोत रखें"
 
+msgid "Keep the image as a local attachment when the upload fails"
+msgstr ""
+
 msgid "Keep the name to 64 characters or fewer."
 msgstr "नाम 64 अक्षरों या उससे कम रखें।"
 
@@ -5912,6 +5954,9 @@ msgstr "आपका कॉन्टेंट सुरक्षित रखा
 
 msgid "Key ending in {keyHint}"
 msgstr "{keyHint} पर समाप्त होने वाली कुंजी"
+
+msgid "Key prefix"
+msgstr ""
 
 msgid "Keyboard shortcuts available in the editor and workspace."
 msgstr "संपादक और कार्यक्षेत्र में उपलब्ध कीबोर्ड शॉर्टकट।"
@@ -7079,6 +7124,9 @@ msgstr "इस प्रोजेक्ट में अभी कोई स्�
 msgid "No schemas match your search."
 msgstr "आपकी खोज से कोई स्कीमा मेल नहीं खाती।"
 
+msgid "No SecretKey saved yet."
+msgstr ""
+
 msgid "No settings found"
 msgstr "कोई सेटिंग नहीं मिली"
 
@@ -7243,6 +7291,9 @@ msgstr "आइटम की क्रमांकित सूची।"
 msgid "Object"
 msgstr "ऑब्जेक्ट"
 
+msgid "Objects are stored as <prefix><md5>.<ext>."
+msgstr ""
+
 msgid "Occurrences of {localizedFirstMessage}"
 msgstr "{localizedFirstMessage} की घटनाएँ"
 
@@ -7317,6 +7368,9 @@ msgstr "केवल PNG, JPEG या WebP छवियाँ अनुमत �
 
 msgid "Only the current document uses <0>#{tag}</0>."
 msgstr "केवल मौजूदा दस्तावेज़ <0>#{tag}</0> का उपयोग करता है।"
+
+msgid "Only used when Public base URL is empty and the bucket is private. 0 disables presigning."
+msgstr ""
 
 msgid "Open"
 msgstr "खोलें"
@@ -7814,6 +7868,9 @@ msgstr "नए टैब में खुलता है"
 msgid "Opens Settings → Skills Studio, where you link a whole folder into another so both agents read the same skills, and add custom skill roots."
 msgstr "Settings → Skills Studio खोलता है, जहाँ आप एक पूरे फ़ोल्डर को दूसरे से जोड़ते हैं ताकि दोनों एजेंट एक ही स्किल पढ़ें, और कस्टम स्किल रूट जोड़ते हैं।"
 
+msgid "Optional canned ACL such as public-read. Leave empty when the bucket policy already allows anonymous reads."
+msgstr ""
+
 msgid "or create a new file <0/>"
 msgstr "या एक नई फ़ाइल बनाएँ <0/>"
 
@@ -8173,6 +8230,9 @@ msgstr "पोर्ट {configuredPort} उपयोग में है, इ�
 msgid "Preferences"
 msgstr "वरीयताएँ"
 
+msgid "Prefix written into documents, for example http://127.0.0.1:9000/ok-images. Leave empty to use the endpoint and bucket URL, or presigned URLs when enabled below."
+msgstr ""
+
 msgid "Preparing search"
 msgstr "खोज तैयार की जा रही है"
 
@@ -8187,6 +8247,9 @@ msgstr "किसी दस्तावेज़ को अलग विंड�
 
 msgid "Present a document as a slide deck in its own window. Works in the OpenKnowledge desktop app only, and needs the Slidev CLI, which you install separately. When on, it appears under Plugins in the sidebar."
 msgstr "किसी दस्तावेज़ को अलग विंडो में स्लाइड डेक के रूप में प्रस्तुत करें। यह केवल OpenKnowledge डेस्कटॉप ऐप में काम करता है और इसके लिए Slidev CLI चाहिए, जिसे आप अलग से इंस्टॉल करते हैं। चालू होने पर यह साइडबार में Plugins के अंतर्गत दिखता है।"
+
+msgid "Presigned URL lifetime (seconds)"
+msgstr ""
 
 msgid "Press <0>Space</0> or tap the blob to start"
 msgstr "शुरू करने के लिए <0>स्पेस</0> दबाएँ या blob पर टैप करें"
@@ -8328,6 +8391,9 @@ msgstr "अस्थायी"
 
 msgid "Public"
 msgstr "सार्वजनिक"
+
+msgid "Public base URL"
+msgstr ""
 
 msgid "Public repository"
 msgstr "सार्वजनिक रिपॉज़िटरी"
@@ -8589,6 +8655,9 @@ msgstr "संदर्भ <0>{0}</0>"
 
 msgid "Reflecting…"
 msgstr "मनन किया जा रहा है…"
+
+msgid "Region"
+msgstr ""
 
 msgid "Reinstall"
 msgstr "फिर से इंस्टॉल करें"
@@ -9195,8 +9264,17 @@ msgstr "यह टिप्पणी सहेजें (Enter)"
 msgid "Saved"
 msgstr "सहेजा गया"
 
+msgid "Saved — enter a new value to replace it"
+msgstr ""
+
 msgid "Saved as <0>{slug}.md</0>"
 msgstr "<0>{slug}.md</0> के रूप में सहेजा गया"
+
+msgid "Saved in .ok/local on this computer (credential store unavailable)."
+msgstr ""
+
+msgid "Saved in the OS credential store."
+msgstr ""
 
 msgid "Saved into this project's skills folder (e.g. <0>.agents/skills</0>), versioned alongside your project."
 msgstr "इस प्रोजेक्ट के स्किल फ़ोल्डर में सहेजा गया (जैसे <0>.agents/skills</0>), आपके प्रोजेक्ट के साथ ही संस्करणित।"
@@ -9365,6 +9443,12 @@ msgstr "दस्तावेज़ खोजे जा रहे हैं"
 
 msgid "Second item"
 msgstr "दूसरा आइटम"
+
+msgid "SecretKey"
+msgstr ""
+
+msgid "SecretKey status unavailable."
+msgstr ""
 
 msgid "Section <0>(optional heading anchor)</0>"
 msgstr "अनुभाग <0>(वैकल्पिक शीर्षक एंकर)</0>"
@@ -11138,6 +11222,9 @@ msgstr "यह फ़ाइल बाइनरी है और इसे पा
 msgid "This file is too large to open in the built-in text editor (1 MB limit). Use Open file below to open it in another app."
 msgstr "यह फ़ाइल अंतर्निहित पाठ संपादक में खोलने के लिए बहुत बड़ी है (1 MB की सीमा)। इसे किसी दूसरे ऐप में खोलने के लिए नीचे Open file का उपयोग करें।"
 
+msgid "This file is too large to preview here. Use Open file."
+msgstr ""
+
 msgid "This file was deleted on the current branch (delete-modify conflict)."
 msgstr "यह फ़ाइल वर्तमान ब्रांच पर हटा दी गई थी (delete-modify विरोध)।"
 
@@ -11333,6 +11420,9 @@ msgstr "यह सेटअप {peers} के साथ साझा है, औ
 
 msgid "This setup is shared with {peers}. Removing it here removes it for {peers} too."
 msgstr "यह सेटअप {peers} के साथ साझा किया गया है। इसे यहाँ हटाने पर यह {peers} के लिए भी हट जाता है।"
+
+msgid "This sheet is empty."
+msgstr ""
 
 msgid "This source bundles several skills — choose one, then Import."
 msgstr "इस स्रोत में कई स्किल हैं — एक चुनें, फिर Import करें।"
@@ -11830,8 +11920,17 @@ msgstr "अपलोड विफल: {message}"
 msgid "Upload from computer"
 msgstr "कंप्यूटर से अपलोड करें"
 
+msgid "Upload images"
+msgstr ""
+
+msgid "Upload images to object storage"
+msgstr ""
+
 msgid "Upload may have succeeded but the sidebar is out of date — refresh to resync"
 msgstr "अपलोड शायद सफल रहा पर साइडबार पुराना है — फिर से सिंक करने के लिए ताज़ा करें"
+
+msgid "Upload pasted images to MinIO or another S3-compatible bucket and insert the public URL instead of saving the file into this project."
+msgstr ""
 
 msgid "Upload skill"
 msgstr "स्किल अपलोड करें"
@@ -12131,6 +12230,9 @@ msgstr "नया क्या है"
 
 msgid "When enabled, the agent opens or refreshes the preview after each edit. Disable if you manage your own preview window (OK Desktop, a browser tab on another display, etc.)."
 msgstr "सक्षम होने पर एजेंट हर संपादन के बाद पूर्वावलोकन खोलता या ताज़ा करता है। यदि आप अपनी पूर्वावलोकन विंडो ख़ुद सँभालते हैं (OK Desktop, किसी दूसरे डिस्प्ले पर ब्राउज़र टैब, आदि) तो इसे अक्षम कर दें।"
+
+msgid "When off, pasted images keep using the attachment folder. This setting applies to this project on this computer only."
+msgstr ""
 
 msgid "When the agent runs its scheduled work."
 msgstr "एजेंट अपना निर्धारित काम कब करता है।"

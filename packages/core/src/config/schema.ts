@@ -370,6 +370,151 @@ export const ConfigSchema = z.looseObject({
       dir: '.',
       attachmentFolderPath: DEFAULT_ATTACHMENT_FOLDER_PATH,
     }),
+  imageHost: z
+    .looseObject({
+      enabled: z
+        .boolean()
+        .register(fieldRegistry, {
+          scope: 'project-local',
+          agentSettable: false,
+          reload: 'live',
+          defaultScope: 'project-local',
+          description:
+            'Upload pasted images to an S3-compatible object store (MinIO) instead of saving them into the project. Per-machine (project-local) — never shared via git, clone, or sync. The SecretKey is stored separately in the OS credential store (or a local file) and is never written to config.',
+        })
+        .default(false),
+      provider: z
+        .enum(['s3'])
+        .register(fieldRegistry, {
+          scope: 'project-local',
+          agentSettable: false,
+          reload: 'live',
+          defaultScope: 'project-local',
+          description:
+            "Object-store provider. Only 's3' is supported; MinIO speaks the S3 protocol. Per-machine (project-local).",
+        })
+        .default('s3'),
+      endpoint: z
+        .string()
+        .register(fieldRegistry, {
+          scope: 'project-local',
+          agentSettable: false,
+          reload: 'live',
+          defaultScope: 'project-local',
+          description:
+            'S3 endpoint URL, for example http://localhost:9000 for MinIO. Per-machine (project-local).',
+        })
+        .optional(),
+      bucket: z
+        .string()
+        .register(fieldRegistry, {
+          scope: 'project-local',
+          agentSettable: false,
+          reload: 'live',
+          defaultScope: 'project-local',
+          description: 'Bucket that receives uploaded images. Per-machine (project-local).',
+        })
+        .optional(),
+      region: z
+        .string()
+        .register(fieldRegistry, {
+          scope: 'project-local',
+          agentSettable: false,
+          reload: 'live',
+          defaultScope: 'project-local',
+          description:
+            "S3 region. MinIO accepts 'us-east-1' (the default). Per-machine (project-local).",
+        })
+        .default('us-east-1'),
+      forcePathStyle: z
+        .boolean()
+        .register(fieldRegistry, {
+          scope: 'project-local',
+          agentSettable: false,
+          reload: 'live',
+          defaultScope: 'project-local',
+          description:
+            'Use path-style bucket URLs (endpoint/bucket/key). MinIO requires true (the default). Per-machine (project-local).',
+        })
+        .default(true),
+      accessKeyId: z
+        .string()
+        .register(fieldRegistry, {
+          scope: 'project-local',
+          agentSettable: false,
+          reload: 'live',
+          defaultScope: 'project-local',
+          description:
+            'S3 AccessKey id. Not a secret, so it may live in config. The matching SecretKey is stored separately. Per-machine (project-local).',
+        })
+        .optional(),
+      publicBaseUrl: z
+        .string()
+        .register(fieldRegistry, {
+          scope: 'project-local',
+          agentSettable: false,
+          reload: 'live',
+          defaultScope: 'project-local',
+          description:
+            'Public URL prefix used in documents, for example http://localhost:9000/ok-images. When empty, a presigned URL is returned if presignExpirySeconds is greater than zero, otherwise the endpoint/bucket URL is used. Per-machine (project-local).',
+        })
+        .optional(),
+      keyPrefix: z
+        .string()
+        .register(fieldRegistry, {
+          scope: 'project-local',
+          agentSettable: false,
+          reload: 'live',
+          defaultScope: 'project-local',
+          description:
+            "Object key prefix for uploaded images, default 'images/'. The full key is <keyPrefix><md5>.<ext>. Per-machine (project-local).",
+        })
+        .default('images/'),
+      acl: z
+        .string()
+        .register(fieldRegistry, {
+          scope: 'project-local',
+          agentSettable: false,
+          reload: 'live',
+          defaultScope: 'project-local',
+          description:
+            "Optional canned ACL sent with each upload, for example 'public-read'. Leave empty when the bucket policy already grants anonymous read (MinIO does not implement S3 ACLs). Per-machine (project-local).",
+        })
+        .optional(),
+      fallbackToLocal: z
+        .boolean()
+        .register(fieldRegistry, {
+          scope: 'project-local',
+          agentSettable: false,
+          reload: 'live',
+          defaultScope: 'project-local',
+          description:
+            'When an image upload fails, keep the image by falling back to the normal local attachment flow instead of failing the paste. Default true. Per-machine (project-local).',
+        })
+        .default(true),
+      presignExpirySeconds: z
+        .number()
+        .int()
+        .min(0)
+        .register(fieldRegistry, {
+          scope: 'project-local',
+          agentSettable: false,
+          reload: 'live',
+          defaultScope: 'project-local',
+          description:
+            'Lifetime of presigned GET URLs when publicBaseUrl is empty and the bucket is private. 0 (the default) disables presigning. Per-machine (project-local).',
+        })
+        .default(0),
+    })
+    .default({
+      enabled: false,
+      provider: 's3',
+      region: 'us-east-1',
+      forcePathStyle: true,
+      keyPrefix: 'images/',
+      fallbackToLocal: true,
+      presignExpirySeconds: 0,
+    }),
   appearance: z
     .looseObject({
       theme: z

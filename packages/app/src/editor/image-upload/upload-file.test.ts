@@ -127,6 +127,20 @@ describe('uploadFile', () => {
     expect(result).toEqual({ url: '/photo.png' });
   });
 
+  test('passes an absolute image-host URL through unchanged', async () => {
+    const { fetch } = captureFetch(() =>
+      jsonResponse(200, {
+        src: 'https://img.example.com/images/9f2c.png',
+        deduped: true,
+      }),
+    );
+    const file = new File(['x'], 'photo.png', { type: 'image/png' });
+
+    const result = await uploadFile(file, ['image/png'], { fetch, docName: TEST_DOC_NAME });
+
+    expect(result).toEqual({ url: 'https://img.example.com/images/9f2c.png' });
+  });
+
   test('preserves an already-server-absolute path without double-slashing', async () => {
     const { fetch } = captureFetch(() =>
       jsonResponse(200, { ok: true, src: 'photo.png', path: '/docs/photo.png' }),

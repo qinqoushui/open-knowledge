@@ -1154,6 +1154,12 @@ msgstr "انتهت مهلة الوصول إلى مفتاح API المحفوظ. �
 msgid "Access token"
 msgstr "رمز الوصول"
 
+msgid "AccessKey"
+msgstr ""
+
+msgid "ACL"
+msgstr ""
+
 msgid "Actions for {label}"
 msgstr "إجراءات {label}"
 
@@ -1982,6 +1988,9 @@ msgstr "استعرض أو ارفع مهارة لهذا المشروع."
 msgid "Browse your repos:"
 msgstr "استعرض مستودعاتك:"
 
+msgid "Bucket"
+msgstr ""
+
 msgid "Bug report {0}"
 msgstr "تقرير علة {0}"
 
@@ -2686,6 +2695,9 @@ msgstr "متصل بـ {host} باسم @{login}"
 msgid "Connected to GitHub"
 msgstr "متصل بـ GitHub"
 
+msgid "Connected."
+msgstr ""
+
 msgid "Connecting"
 msgstr "يجري الاتصال"
 
@@ -2700,6 +2712,9 @@ msgstr "انقطع الاتصال"
 
 msgid "Connection error — try again"
 msgstr "خطأ في الاتصال — أعد المحاولة"
+
+msgid "Connection failed: {0}"
+msgstr ""
 
 msgid "Connection lost — keep this tab open, your edits will sync when reconnected"
 msgstr "فُقد الاتصال — أبقِ هذا التبويب مفتوحًا، وستُزامَن تعديلاتك عند إعادة الاتصال"
@@ -3156,6 +3171,9 @@ msgstr "تعذر وضع {skillName} في {root}: {0}"
 
 msgid "Couldn't prepare this project for publish."
 msgstr "تعذّر تجهيز هذا المشروع للنشر."
+
+msgid "Couldn't preview this file. Use Open file."
+msgstr ""
 
 msgid "Couldn't pull from GitHub. Check your connection and sign-in, then retry."
 msgstr "تعذّر السحب من GitHub. تحقق من اتصالك وتسجيل دخولك، ثم أعد المحاولة."
@@ -4326,6 +4344,9 @@ msgstr "أدخل اسم المضيف الذي يتصل به git، مع :port ا�
 msgid "Enter the public origin your tunnel serves, for example https://notes.example.com"
 msgstr "أدخل الأصل العام الذي يخدمه النفق الخاص بك، على سبيل المثال https://notes.example.com"
 
+msgid "Enter the SecretKey"
+msgstr ""
+
 msgctxt "settings search keyword"
 msgid "enterprise"
 msgstr "المؤسسات"
@@ -4482,6 +4503,9 @@ msgstr "فشل التنظيف بعد النقل إلى المهملات"
 
 msgid "Failed to clean up pending {kind}"
 msgstr "فشل تنظيف {kind} المعلق"
+
+msgid "Failed to clear the SecretKey — {0}"
+msgstr ""
 
 msgid "Failed to create file"
 msgstr "فشل إنشاء الملف"
@@ -4657,6 +4681,9 @@ msgstr "تعذّر حفظ إعداد Slidev"
 msgid "Failed to save the schema field"
 msgstr "فشل حفظ حقل المخطط"
 
+msgid "Failed to save the SecretKey — {0}"
+msgstr ""
+
 msgid "Failed to save theme setting"
 msgstr "فشل حفظ إعداد السمة"
 
@@ -4668,6 +4695,9 @@ msgstr "فشل تخزين الرمز — أعد المحاولة"
 
 msgid "Failed to update attachment location — {detail}"
 msgstr "فشل تحديث موقع المرفقات — {detail}"
+
+msgid "Failed to update image host settings — {0}"
+msgstr ""
 
 msgid "Failed to update markdownlint rules"
 msgstr "فشل تحديث قواعد markdownlint"
@@ -4918,6 +4948,12 @@ msgstr "يجري متابعة تعديلات الوكيل"
 
 msgid "Footnote"
 msgstr "حاشية"
+
+msgid "For example http://127.0.0.1:9000 for a local MinIO."
+msgstr ""
+
+msgid "Force path-style URLs (required by MinIO)"
+msgstr ""
 
 msgid "Force Reload"
 msgstr "إعادة تحميل قسرية"
@@ -5443,6 +5479,9 @@ msgstr "تعذّر إظهار الصورة"
 msgid "Image couldn't be displayed: {errorLabel}"
 msgstr "تعذّر إظهار الصورة: {errorLabel}"
 
+msgid "Image hosting"
+msgstr ""
+
 msgid "Image not found"
 msgstr "الصورة غير موجودة"
 
@@ -5893,6 +5932,9 @@ msgstr "الاحتفاظ بالملف الأصلي"
 msgid "Keep source"
 msgstr "الاحتفاظ بالمصدر"
 
+msgid "Keep the image as a local attachment when the upload fails"
+msgstr ""
+
 msgid "Keep the name to 64 characters or fewer."
 msgstr "اجعل الاسم 64 حرفًا أو أقل."
 
@@ -5916,6 +5958,9 @@ msgstr "تم الاحتفاظ بمحتواك"
 
 msgid "Key ending in {keyHint}"
 msgstr "مفتاح ينتهي بـ {keyHint}"
+
+msgid "Key prefix"
+msgstr ""
 
 msgid "Keyboard shortcuts available in the editor and workspace."
 msgstr "اختصارات لوحة المفاتيح المتاحة في المحرر ومساحة العمل."
@@ -7083,6 +7128,9 @@ msgstr "لا توجد ملفات مخططات في هذا المشروع بعد 
 msgid "No schemas match your search."
 msgstr "لا توجد مخططات تطابق بحثك."
 
+msgid "No SecretKey saved yet."
+msgstr ""
+
 msgid "No settings found"
 msgstr "لم يُعثر على إعدادات"
 
@@ -7247,6 +7295,9 @@ msgstr "قائمة عناصر مرقّمة."
 msgid "Object"
 msgstr "كائن"
 
+msgid "Objects are stored as <prefix><md5>.<ext>."
+msgstr ""
+
 msgid "Occurrences of {localizedFirstMessage}"
 msgstr "مواضع ظهور {localizedFirstMessage}"
 
@@ -7321,6 +7372,9 @@ msgstr "يُسمح بصور PNG أو JPEG أو WebP فقط."
 
 msgid "Only the current document uses <0>#{tag}</0>."
 msgstr "المستند الحالي وحده يستخدم <0>#{tag}</0>."
+
+msgid "Only used when Public base URL is empty and the bucket is private. 0 disables presigning."
+msgstr ""
 
 msgid "Open"
 msgstr "فتح"
@@ -7818,6 +7872,9 @@ msgstr "يفتح في تبويب جديد"
 msgid "Opens Settings → Skills Studio, where you link a whole folder into another so both agents read the same skills, and add custom skill roots."
 msgstr "يفتح الإعدادات ← استوديو المهارات، حيث تربط مجلدًا كاملًا بآخر ليقرأ الوكيلان المهارات نفسها، وتضيف جذور مهارات مخصصة."
 
+msgid "Optional canned ACL such as public-read. Leave empty when the bucket policy already allows anonymous reads."
+msgstr ""
+
 msgid "or create a new file <0/>"
 msgstr "أو أنشئ ملفًا جديدًا <0/>"
 
@@ -8177,6 +8234,9 @@ msgstr "المنفذ {configuredPort} قيد الاستخدام، لذا يعم�
 msgid "Preferences"
 msgstr "التفضيلات"
 
+msgid "Prefix written into documents, for example http://127.0.0.1:9000/ok-images. Leave empty to use the endpoint and bucket URL, or presigned URLs when enabled below."
+msgstr ""
+
 msgid "Preparing search"
 msgstr "يجري تحضير البحث"
 
@@ -8191,6 +8251,9 @@ msgstr "اعرض مستندًا كشرائح تقديمية في نافذة خا
 
 msgid "Present a document as a slide deck in its own window. Works in the OpenKnowledge desktop app only, and needs the Slidev CLI, which you install separately. When on, it appears under Plugins in the sidebar."
 msgstr "اعرض مستندًا كشرائح تقديمية في نافذة خاصة به. يعمل في تطبيق OpenKnowledge لسطح المكتب فقط، ويتطلّب واجهة Slidev لسطر الأوامر التي تُثبَّت بشكل منفصل. عند التمكين يظهر ضمن Plugins في الشريط الجانبي."
+
+msgid "Presigned URL lifetime (seconds)"
+msgstr ""
 
 msgid "Press <0>Space</0> or tap the blob to start"
 msgstr "اضغط <0>مسافة</0> أو انقر على الـ blob للبدء"
@@ -8332,6 +8395,9 @@ msgstr "مؤقت"
 
 msgid "Public"
 msgstr "عام"
+
+msgid "Public base URL"
+msgstr ""
 
 msgid "Public repository"
 msgstr "مستودع عام"
@@ -8593,6 +8659,9 @@ msgstr "مرجع <0>{0}</0>"
 
 msgid "Reflecting…"
 msgstr "يجري التأمل…"
+
+msgid "Region"
+msgstr ""
 
 msgid "Reinstall"
 msgstr "إعادة التثبيت"
@@ -9199,8 +9268,17 @@ msgstr "حفظ هذا التعليق (Enter)"
 msgid "Saved"
 msgstr "تم الحفظ"
 
+msgid "Saved — enter a new value to replace it"
+msgstr ""
+
 msgid "Saved as <0>{slug}.md</0>"
 msgstr "حُفظ باسم <0>{slug}.md</0>"
+
+msgid "Saved in .ok/local on this computer (credential store unavailable)."
+msgstr ""
+
+msgid "Saved in the OS credential store."
+msgstr ""
 
 msgid "Saved into this project's skills folder (e.g. <0>.agents/skills</0>), versioned alongside your project."
 msgstr "يُحفظ في مجلد مهارات هذا المشروع (مثل <0>.agents/skills</0>)، ويُؤرشف إصداريًا مع مشروعك."
@@ -9369,6 +9447,12 @@ msgstr "يجري البحث في المستندات"
 
 msgid "Second item"
 msgstr "العنصر الثاني"
+
+msgid "SecretKey"
+msgstr ""
+
+msgid "SecretKey status unavailable."
+msgstr ""
 
 msgid "Section <0>(optional heading anchor)</0>"
 msgstr "القسم <0>(مرساة عنوان اختيارية)</0>"
@@ -11142,6 +11226,9 @@ msgstr "هذا الملف ثنائي ولا يمكن عرضه كنص."
 msgid "This file is too large to open in the built-in text editor (1 MB limit). Use Open file below to open it in another app."
 msgstr "هذا الملف أكبر من أن يُفتح في محرر النصوص المدمج (الحد 1 ميغابايت). استخدم «فتح ملف» أدناه لفتحه في تطبيق آخر."
 
+msgid "This file is too large to preview here. Use Open file."
+msgstr ""
+
 msgid "This file was deleted on the current branch (delete-modify conflict)."
 msgstr "تم حذف هذا الملف على الفرع الحالي (تعارض حذف/تعديل)."
 
@@ -11337,6 +11424,9 @@ msgstr "هذا الإعداد مشترك مع {peers}، ولا يستطيع Open
 
 msgid "This setup is shared with {peers}. Removing it here removes it for {peers} too."
 msgstr "هذا الإعداد مشترك مع {peers}. إزالته من هنا تزيله لـ {peers} أيضًا."
+
+msgid "This sheet is empty."
+msgstr ""
 
 msgid "This source bundles several skills — choose one, then Import."
 msgstr "يحزم هذا المصدر عدة مهارات — اختر واحدة، ثم استورد."
@@ -11834,8 +11924,17 @@ msgstr "فشل الرفع: {message}"
 msgid "Upload from computer"
 msgstr "الرفع من الجهاز"
 
+msgid "Upload images"
+msgstr ""
+
+msgid "Upload images to object storage"
+msgstr ""
+
 msgid "Upload may have succeeded but the sidebar is out of date — refresh to resync"
 msgstr "ربما نجح الرفع لكن الشريط الجانبي قديم — حدّث لإعادة المزامنة"
+
+msgid "Upload pasted images to MinIO or another S3-compatible bucket and insert the public URL instead of saving the file into this project."
+msgstr ""
 
 msgid "Upload skill"
 msgstr "رفع مهارة"
@@ -12135,6 +12234,9 @@ msgstr "ما الجديد"
 
 msgid "When enabled, the agent opens or refreshes the preview after each edit. Disable if you manage your own preview window (OK Desktop, a browser tab on another display, etc.)."
 msgstr "عند التفعيل، يفتح الوكيل المعاينة أو يحدّثها بعد كل تعديل. عطّله إن كنت تدير نافذة معاينتك بنفسك (OK Desktop، أو تبويب متصفح على شاشة أخرى، وما إلى ذلك)."
+
+msgid "When off, pasted images keep using the attachment folder. This setting applies to this project on this computer only."
+msgstr ""
 
 msgid "When the agent runs its scheduled work."
 msgstr "متى ينفّذ الوكيل عمله المجدول."

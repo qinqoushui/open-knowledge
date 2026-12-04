@@ -24,6 +24,7 @@ import { getEditorDocName } from '../extensions/doc-context.ts';
 import { getEditorSingleFileMode } from '../extensions/editor-mode-context.ts';
 import { buildUnresolvedWikiLinkAttrs } from '../extensions/wiki-link-helpers.ts';
 import { HttpResponseParseError } from '../http-client.ts';
+import { isAbsoluteUrl } from './absolute-url.ts';
 import { singleFileUploadMessage } from './upload-admission.ts';
 import {
   attachmentFolderRefusalMessage,
@@ -314,16 +315,18 @@ export async function uploadAndInsert(
   }
   const body: UploadAssetSuccess = success.data;
   const src = body.src;
+  const remote = isAbsoluteUrl(src);
   const deduped = body.deduped === true;
   const parentDocDir = parentDir(parentDocName);
-  const assetContentPath =
-    typeof body.path === 'string' && body.path.length > 0
+  const assetContentPath = remote
+    ? src
+    : typeof body.path === 'string' && body.path.length > 0
       ? body.path
       : parentDocDir
         ? `${parentDocDir}/${src}`
         : src;
 
-  if (deduped && DEFAULT_DEDUP_UI !== 'silent') {
+  if (!remote && deduped && DEFAULT_DEDUP_UI !== 'silent') {
     toast.info(t`Already at ${assetContentPath} — reusing.`);
   }
 
@@ -335,9 +338,9 @@ export async function uploadAndInsert(
 
   const tr = state.tr.setMeta(uploadPluginKey, { type: 'remove', id: uploadId });
 
-  const relPath = shortestImageRef(assetContentPath, parentDocName);
+  const relPath = remote ? src : shortestImageRef(assetContentPath, parentDocName);
 
-  const resolvedSrc = `/${assetContentPath}`;
+  const resolvedSrc = remote ? src : `/${assetContentPath}`;
 
   if (shape.kind === 'jsx-file') {
     const jsxNode = state.schema.nodes.jsxComponent;

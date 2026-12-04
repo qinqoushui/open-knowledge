@@ -3,6 +3,7 @@ import {
   UploadAssetSuccessSchema,
 } from '@inkeep/open-knowledge-core/schemas/api';
 import { HttpResponseParseError } from '../http-client.ts';
+import { isAbsoluteUrl } from './absolute-url.ts';
 import { getCurrentDocName } from './current-doc-name.ts';
 import { singleFileUploadMessage } from './upload-admission.ts';
 import {
@@ -99,6 +100,6 @@ export async function uploadFile(
     });
   }
   const resolved = success.data.path ?? success.data.src;
-  const url = resolved.startsWith('/') ? resolved : `/${resolved}`;
+  const url = isAbsoluteUrl(resolved) || resolved.startsWith('/') ? resolved : `/${resolved}`;
   return { url };
 }

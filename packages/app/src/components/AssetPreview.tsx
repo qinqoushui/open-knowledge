@@ -4,6 +4,8 @@ import { Trans } from '@lingui/react/macro';
 import { useState } from 'react';
 import { MermaidFileViewer } from '@/components/MermaidFileViewer';
 import { NotInSidebarIndicator } from '@/components/NotInSidebarIndicator';
+import { OfficePreview } from '@/components/OfficePreview';
+import { officePreviewKindForExtension } from '@/components/office-preview';
 import { TextViewer } from '@/components/TextViewer';
 import { Button } from '@/components/ui/button';
 import { LoadingImage } from '@/components/ui/loading-image';
@@ -45,6 +47,19 @@ function AssetPreviewBody({ assetPath, mediaKind }: AssetPreviewProps) {
   const extension = rawExtension.length > 0 ? rawExtension.toUpperCase() : 'FILE';
 
   const effectiveMediaKind: InlineAssetMediaKind | null = forceText ? 'text' : mediaKind;
+  const officeKind = forceText ? null : officePreviewKindForExtension(rawExtension);
+
+  if (officeKind) {
+    return (
+      <OfficePreview
+        key={assetPath}
+        assetPath={assetPath}
+        src={src}
+        extension={rawExtension.toLowerCase()}
+        officeKind={officeKind}
+      />
+    );
+  }
 
   if (effectiveMediaKind === 'pdf') {
     return (

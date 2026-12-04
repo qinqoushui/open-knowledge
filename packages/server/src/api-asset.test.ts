@@ -61,6 +61,9 @@ describe('GET /api/asset', () => {
     writeFileSync(join(contentDir, 'docs', 'photo.png'), 'fake-png-bytes');
     writeFileSync(join(contentDir, 'docs', 'clip.mp4'), 'fake-mp4-bytes');
     writeFileSync(join(contentDir, 'docs', 'paper.pdf'), 'fake-pdf-bytes');
+    writeFileSync(join(contentDir, 'docs', 'report.docx'), 'fake-docx-bytes');
+    writeFileSync(join(contentDir, 'docs', 'data.xlsx'), 'fake-xlsx-bytes');
+    writeFileSync(join(contentDir, 'docs', 'guide.chm'), 'fake-chm-bytes');
     writeFileSync(
       join(contentDir, 'docs', 'scripted.svg'),
       '<svg><script>alert("xss")</script></svg>',
@@ -102,6 +105,31 @@ describe('GET /api/asset', () => {
     expect(res.headers.get('content-disposition')).toBe('inline');
     expect(res.headers.get('x-content-type-options')).toBe('nosniff');
     expect(await res.text()).toBe('fake-pdf-bytes');
+  });
+
+  test('serves Office documents with their OOXML content types', async () => {
+    const docx = await fetch(assetUrl(harness.baseURL, 'docs/report.docx'));
+    expect(docx.status).toBe(200);
+    expect(docx.headers.get('content-type')).toBe(
+      'application/vnd.openxmlformats-officedocument.wordprocessingml.document',
+    );
+    expect(docx.headers.get('content-disposition')).toBe('attachment');
+    expect(await docx.text()).toBe('fake-docx-bytes');
+
+    const xlsx = await fetch(assetUrl(harness.baseURL, 'docs/data.xlsx'));
+    expect(xlsx.status).toBe(200);
+    expect(xlsx.headers.get('content-type')).toBe(
+      'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet',
+    );
+    expect(await xlsx.text()).toBe('fake-xlsx-bytes');
+  });
+
+  test('serves CHM help files as attachments', async () => {
+    const res = await fetch(assetUrl(harness.baseURL, 'docs/guide.chm'));
+    expect(res.status).toBe(200);
+    expect(res.headers.get('content-type')).toBe('application/vnd.ms-htmlhelp');
+    expect(res.headers.get('content-disposition')).toBe('attachment');
+    expect(await res.text()).toBe('fake-chm-bytes');
   });
 
   test('serves SVG with a CSP sandbox for direct navigation', async () => {

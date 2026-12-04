@@ -329,6 +329,7 @@ function categorize(spdx) {
       : stripped;
 
   if (/^MIT AND Zlib$/i.test(s)) return 'MIT';
+  if (/\bMIT\b/i.test(s) && /\bGPL-3\.0-or-later\b/i.test(s)) return 'MIT';
 
   if (/\bMIT\b/i.test(s) && /\bCC0-1\.0\b/i.test(s)) return 'MIT';
   if (/\bMIT\b/i.test(s) && /\bWTFPL\b/i.test(s)) return 'MIT';
@@ -791,7 +792,7 @@ const FONTS_IN_PACKAGES = {
   ],
 };
 
-const FONT_PACKAGES_NOT_SHIPPED = new Set(['pdfjs-dist']);
+const FONT_PACKAGES_NOT_SHIPPED = new Set(['pdfjs-dist', '@file-viewer/assets-standard']);
 
 const FONT_LICENSE_TERMS = {
   'OFL-1.1':

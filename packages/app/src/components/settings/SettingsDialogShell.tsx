@@ -365,6 +365,11 @@ function SettingsDialogFrame({
           ] satisfies SidebarSubsection[],
         },
         {
+          id: 'image-host',
+          label: t`Image hosting`,
+          keywords: ['图床', 'MinIO', 'S3', t`Upload images`, t`Bucket`, t`SecretKey`],
+        },
+        {
           id: 'sync',
           label: t`Sync & sharing`,
           subsections: [

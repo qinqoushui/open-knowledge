@@ -333,6 +333,7 @@ import {
   createWorkspaceToolsRoutes,
   type GeneratedIndexSettingsStatus,
 } from './http/workspace-tools-routes.ts';
+import type { ImageHostService } from './image-host/service.ts';
 import {
   removableSkillOccurrenceDirs,
   resolveGlobalNativeSkillDir,
@@ -1333,6 +1334,7 @@ interface ApiExtensionBaseOptions {
   serverInstanceId: string;
   getFileIndex: () => ReadonlyMap<string, FileIndexEntry>;
   getAttachmentFolderPath?: () => string;
+  imageHostService?: ImageHostService;
   getFileIndexGeneration?: () => number;
   getFolderIndex?: () => ReadonlyMap<string, FolderIndexEntry>;
   onReferencedAssetsCacheInvalidator?: (invalidate: () => void) => void;
@@ -1855,6 +1857,7 @@ export function createApiExtension(options: ApiExtensionOptions): Extension & {
     serverInstanceId,
     getFileIndex,
     getAttachmentFolderPath,
+    imageHostService,
     getAllFilesIndex = getFileIndex,
     mutateFileIndex = (event: DiskEvent) =>
       applyDiskEventToLiveAllFilesIndex(event, getAllFilesIndex),
@@ -5747,6 +5750,7 @@ export function createApiExtension(options: ApiExtensionOptions): Extension & {
     commitOkArtifactWrite,
     fileOpsService,
     assetService,
+    imageHostService,
     extractAgentIdentity,
     recordDerivedDocumentBestEffort,
     invalidateReferencedAssetsCache,

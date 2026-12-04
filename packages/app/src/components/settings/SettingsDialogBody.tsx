@@ -25,6 +25,9 @@ const AttachmentsSection = lazySection(
 const ContentRulesSection = lazySection(
   async () => (await import('./ContentRulesSection')).ContentRulesSection,
 );
+const ImageHostSection = lazySection(
+  async () => (await import('./ImageHostSection')).ImageHostSection,
+);
 const SectionSkeleton = lazySection(async () => (await import('./field-controls')).SectionSkeleton);
 const HotkeysSection = lazySection(async () => (await import('./HotkeysSection')).HotkeysSection);
 const IntegrationsSection = lazySection(
@@ -178,6 +181,9 @@ export function SettingsDialogBody({
         {isTerminalSettingsAvailable() ? <TerminalSection /> : null}
       </section>
     );
+  }
+  if (activeId === 'image-host') {
+    return <ImageHostSection />;
   }
   if (activeId === 'agent-connections') {
     return <AgentConnectionsSection />;

@@ -1154,6 +1154,12 @@ msgstr "Przekroczono czas dostępu do zapisanego klucza API. Poczekaj na zakońc
 msgid "Access token"
 msgstr "Token dostępowy"
 
+msgid "AccessKey"
+msgstr ""
+
+msgid "ACL"
+msgstr ""
+
 msgid "Actions for {label}"
 msgstr "Akcje dla {label}"
 
@@ -1982,6 +1988,9 @@ msgstr "Przeglądaj lub wgraj umiejętność dla tego projektu."
 msgid "Browse your repos:"
 msgstr "Przeglądaj swoje repozytoria:"
 
+msgid "Bucket"
+msgstr ""
+
 msgid "Bug report {0}"
 msgstr "Zgłoszenie błędu {0}"
 
@@ -2686,6 +2695,9 @@ msgstr "Połączono z {host} jako @{login}"
 msgid "Connected to GitHub"
 msgstr "Połączono z GitHubem"
 
+msgid "Connected."
+msgstr ""
+
 msgid "Connecting"
 msgstr "Łączenie"
 
@@ -2700,6 +2712,9 @@ msgstr "Połączenie zostało zerwane"
 
 msgid "Connection error — try again"
 msgstr "Błąd połączenia — spróbuj ponownie"
+
+msgid "Connection failed: {0}"
+msgstr ""
 
 msgid "Connection lost — keep this tab open, your edits will sync when reconnected"
 msgstr "Utracono połączenie — nie zamykaj tej karty, Twoje edycje zostaną zsynchronizowane po ponownym połączeniu"
@@ -3156,6 +3171,9 @@ msgstr "Nie udało się umieścić {skillName} w {root}: {0}"
 
 msgid "Couldn't prepare this project for publish."
 msgstr "Nie udało się przygotować tego projektu do publikacji."
+
+msgid "Couldn't preview this file. Use Open file."
+msgstr ""
 
 msgid "Couldn't pull from GitHub. Check your connection and sign-in, then retry."
 msgstr "Nie udało się pobrać z repozytorium GitHub. Sprawdź połączenie i logowanie, potem spróbuj ponownie."
@@ -4326,6 +4344,9 @@ msgstr "Wpisz nazwę hosta, z którym łączy się git, z opcjonalnym :port, bez
 msgid "Enter the public origin your tunnel serves, for example https://notes.example.com"
 msgstr "Wpisz publiczny origin, pod którym działa Twój tunel, np. https://notes.example.com"
 
+msgid "Enter the SecretKey"
+msgstr ""
+
 msgctxt "settings search keyword"
 msgid "enterprise"
 msgstr "enterprise"
@@ -4482,6 +4503,9 @@ msgstr "Nie udało się posprzątać po usunięciu do kosza"
 
 msgid "Failed to clean up pending {kind}"
 msgstr "Nie udało się wyczyścić oczekującego {kind}"
+
+msgid "Failed to clear the SecretKey — {0}"
+msgstr ""
 
 msgid "Failed to create file"
 msgstr "Nie udało się utworzyć pliku"
@@ -4657,6 +4681,9 @@ msgstr "Nie udało się zapisać ustawienia Slidev"
 msgid "Failed to save the schema field"
 msgstr "Nie udało się zapisać pola schematu"
 
+msgid "Failed to save the SecretKey — {0}"
+msgstr ""
+
 msgid "Failed to save theme setting"
 msgstr "Nie udało się zapisać ustawienia motywu"
 
@@ -4668,6 +4695,9 @@ msgstr "Nie udało się zapisać tokenu — spróbuj ponownie"
 
 msgid "Failed to update attachment location — {detail}"
 msgstr "Nie udało się zaktualizować lokalizacji załączników — {detail}"
+
+msgid "Failed to update image host settings — {0}"
+msgstr ""
 
 msgid "Failed to update markdownlint rules"
 msgstr "Nie udało się zaktualizować reguł markdownlint"
@@ -4918,6 +4948,12 @@ msgstr "Śledzenie zmian agenta"
 
 msgid "Footnote"
 msgstr "Przypis"
+
+msgid "For example http://127.0.0.1:9000 for a local MinIO."
+msgstr ""
+
+msgid "Force path-style URLs (required by MinIO)"
+msgstr ""
 
 msgid "Force Reload"
 msgstr "Wymuś przeładowanie"
@@ -5443,6 +5479,9 @@ msgstr "Nie można wyświetlić obrazu"
 msgid "Image couldn't be displayed: {errorLabel}"
 msgstr "Nie można wyświetlić obrazu: {errorLabel}"
 
+msgid "Image hosting"
+msgstr ""
+
 msgid "Image not found"
 msgstr "Nie znaleziono obrazu"
 
@@ -5893,6 +5932,9 @@ msgstr "Zachowaj oryginalny plik"
 msgid "Keep source"
 msgstr "Zachowaj źródło"
 
+msgid "Keep the image as a local attachment when the upload fails"
+msgstr ""
+
 msgid "Keep the name to 64 characters or fewer."
 msgstr "Nazwa może mieć najwyżej 64 znaki."
 
@@ -5916,6 +5958,9 @@ msgstr "Zachowano Twoją zawartość"
 
 msgid "Key ending in {keyHint}"
 msgstr "Klawisz kończący się na {keyHint}"
+
+msgid "Key prefix"
+msgstr ""
 
 msgid "Keyboard shortcuts available in the editor and workspace."
 msgstr "Skróty klawiszowe dostępne w edytorze i obszarze roboczym."
@@ -7083,6 +7128,9 @@ msgstr "W tym projekcie nie ma jeszcze plików schematów — utwórz jeden, aby
 msgid "No schemas match your search."
 msgstr "Żaden schemat nie pasuje do wyszukiwania."
 
+msgid "No SecretKey saved yet."
+msgstr ""
+
 msgid "No settings found"
 msgstr "Nie znaleziono ustawień"
 
@@ -7247,6 +7295,9 @@ msgstr "Lista numerowana elementów."
 msgid "Object"
 msgstr "Obiekt"
 
+msgid "Objects are stored as <prefix><md5>.<ext>."
+msgstr ""
+
 msgid "Occurrences of {localizedFirstMessage}"
 msgstr "Wystąpienia: {localizedFirstMessage}"
 
@@ -7321,6 +7372,9 @@ msgstr "Dozwolone są tylko obrazy PNG, JPEG lub WebP."
 
 msgid "Only the current document uses <0>#{tag}</0>."
 msgstr "Tylko bieżący dokument używa <0>#{tag}</0>."
+
+msgid "Only used when Public base URL is empty and the bucket is private. 0 disables presigning."
+msgstr ""
 
 msgid "Open"
 msgstr "Otwórz"
@@ -7818,6 +7872,9 @@ msgstr "Otwiera się w nowej karcie"
 msgid "Opens Settings → Skills Studio, where you link a whole folder into another so both agents read the same skills, and add custom skill roots."
 msgstr "Otwiera Ustawienia → Studio umiejętności, gdzie łączysz cały folder z innym, aby oba agenci korzystały z tych samych umiejętności, oraz dodajesz własne katalogi nadrzędne umiejętności."
 
+msgid "Optional canned ACL such as public-read. Leave empty when the bucket policy already allows anonymous reads."
+msgstr ""
+
 msgid "or create a new file <0/>"
 msgstr "lub utwórz nowy plik <0/>"
 
@@ -8177,6 +8234,9 @@ msgstr "Port {configuredPort} jest zajęty, więc serwer działa na porcie {boun
 msgid "Preferences"
 msgstr "Preferencje"
 
+msgid "Prefix written into documents, for example http://127.0.0.1:9000/ok-images. Leave empty to use the endpoint and bucket URL, or presigned URLs when enabled below."
+msgstr ""
+
 msgid "Preparing search"
 msgstr "Przygotowywanie wyszukiwania"
 
@@ -8191,6 +8251,9 @@ msgstr "Wyświetl dokument jako prezentację w osobnym oknie. Dodaj <0>slides: t
 
 msgid "Present a document as a slide deck in its own window. Works in the OpenKnowledge desktop app only, and needs the Slidev CLI, which you install separately. When on, it appears under Plugins in the sidebar."
 msgstr "Wyświetl dokument jako prezentację w osobnym oknie. Działa tylko w aplikacji desktopowej OpenKnowledge i wymaga Slidev CLI, który instalujesz osobno. Po włączeniu pojawia się pod Wtyczkami na pasku bocznym."
+
+msgid "Presigned URL lifetime (seconds)"
+msgstr ""
 
 msgid "Press <0>Space</0> or tap the blob to start"
 msgstr "Naciśnij <0>Spację</0> lub dotknij bloba, aby rozpocząć"
@@ -8332,6 +8395,9 @@ msgstr "przejściowa"
 
 msgid "Public"
 msgstr "Publiczne"
+
+msgid "Public base URL"
+msgstr ""
 
 msgid "Public repository"
 msgstr "Repozytorium publiczne"
@@ -8593,6 +8659,9 @@ msgstr "Referencja <0>{0}</0>"
 
 msgid "Reflecting…"
 msgstr "Rozważam…"
+
+msgid "Region"
+msgstr ""
 
 msgid "Reinstall"
 msgstr "Zainstaluj ponownie"
@@ -9199,8 +9268,17 @@ msgstr "Zapisz ten komentarz (Enter)"
 msgid "Saved"
 msgstr "Zapisano"
 
+msgid "Saved — enter a new value to replace it"
+msgstr ""
+
 msgid "Saved as <0>{slug}.md</0>"
 msgstr "Zapisano jako <0>{slug}.md</0>"
+
+msgid "Saved in .ok/local on this computer (credential store unavailable)."
+msgstr ""
+
+msgid "Saved in the OS credential store."
+msgstr ""
 
 msgid "Saved into this project's skills folder (e.g. <0>.agents/skills</0>), versioned alongside your project."
 msgstr "Zapisano w folderze umiejętności tego projektu (np. <0>.agents/skills</0>), wersjonowanym razem z projektem."
@@ -9369,6 +9447,12 @@ msgstr "Wyszukiwanie dokumentów"
 
 msgid "Second item"
 msgstr "Drugi element"
+
+msgid "SecretKey"
+msgstr ""
+
+msgid "SecretKey status unavailable."
+msgstr ""
 
 msgid "Section <0>(optional heading anchor)</0>"
 msgstr "Sekcja <0>(opcjonalna kotwica nagłówka)</0>"
@@ -11142,6 +11226,9 @@ msgstr "Ten plik jest binarny i nie można go wyświetlić jako tekstu."
 msgid "This file is too large to open in the built-in text editor (1 MB limit). Use Open file below to open it in another app."
 msgstr "Ten plik jest za duży, aby otworzyć go w wbudowanym edytorze tekstu (limit 1 MB). Użyj poniższego Otwórz plik, aby otworzyć go w innej aplikacji."
 
+msgid "This file is too large to preview here. Use Open file."
+msgstr ""
+
 msgid "This file was deleted on the current branch (delete-modify conflict)."
 msgstr "Ten plik został usunięty na bieżącej gałęzi (konflikt usunięcie–modyfikacja)."
 
@@ -11337,6 +11424,9 @@ msgstr "Ta konfiguracja jest współdzielona z {peers}, więc OpenKnowledge nie 
 
 msgid "This setup is shared with {peers}. Removing it here removes it for {peers} too."
 msgstr "Ta konfiguracja jest współdzielona z {peers}. Usunięcie jej tutaj usuwa ją także dla {peers}."
+
+msgid "This sheet is empty."
+msgstr ""
 
 msgid "This source bundles several skills — choose one, then Import."
 msgstr "To źródło zawiera kilka umiejętności — wybierz jedną, a następnie kliknij Importuj."
@@ -11834,8 +11924,17 @@ msgstr "Przesyłanie nie powiodło się: {message}"
 msgid "Upload from computer"
 msgstr "Prześlij z komputera"
 
+msgid "Upload images"
+msgstr ""
+
+msgid "Upload images to object storage"
+msgstr ""
+
 msgid "Upload may have succeeded but the sidebar is out of date — refresh to resync"
 msgstr "Przesyłanie mogło się udać, ale panel boczny jest nieaktualny — odśwież, aby zsynchronizować ponownie"
+
+msgid "Upload pasted images to MinIO or another S3-compatible bucket and insert the public URL instead of saving the file into this project."
+msgstr ""
 
 msgid "Upload skill"
 msgstr "Prześlij umiejętność"
@@ -12135,6 +12234,9 @@ msgstr "Co nowego"
 
 msgid "When enabled, the agent opens or refreshes the preview after each edit. Disable if you manage your own preview window (OK Desktop, a browser tab on another display, etc.)."
 msgstr "Po włączeniu agent otwiera lub odświeża podgląd po każdej edycji. Wyłącz, jeśli sam zarządzasz oknem podglądu (OK Desktop, karta przeglądarki na drugim monitorze itp.)."
+
+msgid "When off, pasted images keep using the attachment folder. This setting applies to this project on this computer only."
+msgstr ""
 
 msgid "When the agent runs its scheduled work."
 msgstr "Kiedy agent uruchamia zaplanowane zadania."

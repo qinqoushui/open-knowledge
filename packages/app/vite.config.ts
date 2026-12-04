@@ -1,4 +1,5 @@
 import { join } from 'node:path';
+import { fileViewerRenderers } from '@file-viewer/vite-plugin';
 import babel from '@rolldown/plugin-babel';
 import react from '@vitejs/plugin-react';
 import { defineConfig } from 'vite';
@@ -77,6 +78,24 @@ export default defineConfig({
     // See `vite.react-babel.ts` for the plugin-before-preset rationale; the
     // options are shared with the Electron renderer build.
     babel(RENDERER_BABEL_OPTIONS),
+    fileViewerRenderers({
+      formats: [
+        'docx',
+        'docm',
+        'doc',
+        'xlsx',
+        'xlsm',
+        'xls',
+        'xlsb',
+        'pptx',
+        'pptm',
+        'ppt',
+        'chm',
+      ],
+      inject: false,
+      copyAssets: true,
+      chunkStrategy: 'renderer',
+    }),
     hocuspocusPlugin(),
     ...(startupRequest === undefined
       ? []

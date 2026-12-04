@@ -36,6 +36,8 @@
   ],
   "dependencies": {
     "@agentclientprotocol/sdk": "^1.1.0",
+    "@aws-sdk/client-s3": "^3.1184.0",
+    "@aws-sdk/s3-request-presigner": "^3.1184.0",
     "@hocuspocus/server": "4.0.0-rc.1",
     "@hono/node-server": "^2.0.12",
     "@inkeep/open-knowledge-core": "workspace:*",
